@@ -1,0 +1,1136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>eRevCom — You make it. Now let customers know your name.</title>
+  <meta name="description"
+    content="We help Indian makers, manufacturers and small businesses sell directly to customers with their own brand, website, and customer relationships.">
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg?v=2">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/logo/favicon-32.png?v=2">
+  <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png?v=2">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/booking.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/utilities.css">
+  <link rel="preload" as="image" href="assets/images/hero/hero-home.webp" fetchpriority="high">
+  <!-- TEMPORARY PLACEHOLDER IMAGES: replace with real photos -->
+</head>
+
+<body class="page-home">
+
+  <!-- ======================================================================
+       Site Header & Navigation
+       ====================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="nav-container">
+
+      <!-- 1. Left: Brand Logo -->
+      <div class="nav-brand">
+        <a href="index.html" class="nav-logo-link" aria-label="eRevCom Homepage">
+          <!-- DRAFT: Request design team for a proper wordmark-only SVG logo -->
+          <img src="assets/logo-yellow.png?v=2" alt="eRevCom" class="nav-logo-img">
+        </a>
+      </div>
+
+      <!-- 2. Center: Navigation Links -->
+      <nav class="nav-desktop-menu" aria-label="Main Navigation">
+        <ul class="nav-link-list">
+          <li class="nav-item"><a href="our-services.html" class="nav-link">Our Services</a></li>
+          <li class="nav-item"><a href="our-work.html" class="nav-link">Our Work</a></li>
+          <li class="nav-item"><a href="how-we-work.html" class="nav-link">How We Work</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="faq.html" class="nav-link">FAQ</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <!-- 3. Right: Yellow WhatsApp Button & Mobile Toggle -->
+      <div class="nav-actions">
+        <a href="https://wa.me/919773694795?text=Hi%20eRevCom"
+           class="btn-whatsapp-nav"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="WhatsApp us">
+          <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4-.1-.5s-.7-1.7-.9-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.4 5L2 22l5.2-1.4c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.9-1.4-1.4-3-1.4-4.7 0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.7-8.5 8.7z"/>
+          </svg>
+          <span>WhatsApp us</span>
+          <span class="arrow-icon">&nearr;</span>
+        </a>
+
+        <!-- Hamburger Button for Mobile -->
+        <button class="nav-toggle-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+          <span class="hamburger-line line-1"></span>
+          <span class="hamburger-line line-2"></span>
+          <span class="hamburger-line line-3"></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Mobile Backdrop Overlay -->
+  <div class="mobile-nav-backdrop" id="mobile-nav-backdrop"></div>
+
+  <!-- Mobile Collapsed Navigation Drawer -->
+  <aside class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile Navigation Menu">
+    <div class="mobile-drawer-header">
+      <img src="assets/logo-yellow.png?v=2" alt="eRevCom" class="mobile-drawer-logo">
+      <button class="mobile-drawer-close" aria-label="Close navigation menu">&times;</button>
+    </div>
+
+    <nav class="mobile-nav-links">
+      <a href="our-services.html" class="mobile-nav-link"><span>Our Services</span><span class="nav-arrow">&rarr;</span></a>
+      <a href="our-work.html" class="mobile-nav-link"><span>Our Work</span><span class="nav-arrow">&rarr;</span></a>
+      <a href="how-we-work.html" class="mobile-nav-link"><span>How We Work</span><span class="nav-arrow">&rarr;</span></a>
+      <a href="about.html" class="mobile-nav-link"><span>About</span><span class="nav-arrow">&rarr;</span></a>
+      <a href="faq.html" class="mobile-nav-link"><span>FAQ</span><span class="nav-arrow">&rarr;</span></a>
+      <a href="contact.html" class="mobile-nav-link"><span>Contact Us</span><span class="nav-arrow">&rarr;</span></a>
+    </nav>
+
+    <div class="mobile-drawer-cta">
+      <a href="https://wa.me/919773694795?text=Hi%20eRevCom"
+         class="btn-whatsapp-mobile-drawer"
+         target="_blank"
+         rel="noopener noreferrer">
+        <svg class="icon-wa" viewBox="0 0 24 24" style="width: 20px; height: 20px; fill: currentColor;" aria-hidden="true">
+          <path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4-.1-.5s-.7-1.7-.9-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.4 5L2 22l5.2-1.4c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.9-1.4-1.4-3-1.4-4.7 0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.7-8.5 8.7z"/>
+        </svg>
+        <span>WhatsApp us</span>
+        <span>&nearr;</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- Sticky WhatsApp Button on Mobile -->
+  <a href="https://wa.me/919773694795?text=Hi%20eRevCom" class="btn-sticky-mobile-whatsapp" target="_blank"
+    rel="noopener noreferrer" aria-label="WhatsApp us">
+    <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+      <path
+        d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4-.1-.5s-.7-1.7-.9-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.4 5L2 22l5.2-1.4c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.9-1.4-1.4-3-1.4-4.7 0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.7-8.5 8.7z" />
+    </svg>
+    <span>WhatsApp us</span>
+  </a>
+
+  <main id="main-content">
+
+    <!-- ====================================================================
+         SECTION 1: Hero (Top of page) - Full-Width Video-Ready Background
+         ==================================================================== -->
+    <!-- ====================================================================
+         SECTION 1: Hero (Top of page) - Full-Width Photo Background
+         ==================================================================== -->
+    <section class="section-hero screen-section" id="hero">
+
+      <!-- Media Background Layer -->
+      <div class="hero-media" aria-hidden="true">
+        <picture>
+          <source media="(max-width: 768px)" srcset="assets/images/hero/hero-home-mobile.webp">
+          <img src="assets/images/hero/hero-home.webp"
+            alt="Handcrafted Indian artisanal pottery, brassware, and textiles arranged on dark rustic wood"
+            class="hero-media-asset" width="1920" height="1072" fetchpriority="high">
+        </picture>
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+
+          <div class="hero-eyebrow">
+            <span class="hero-eyebrow-dot"></span>
+            <span>For anyone who makes or sells something in India</span>
+          </div>
+
+          <h1 class="hero-title">Make it. Name it. Own it.</h1>
+
+          <p class="hero-subhead">You make it. Now let customers know your name.</p>
+
+          <div class="hero-hindi-wrap">
+            <span class="hero-hindi">नाम आपका, ग्राहक आपके।</span>
+          </div>
+
+          <p class="hero-desc">
+            Whatever you make, we help you sell it directly to customers, under your own brand.
+          </p>
+
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary js-open-booking" data-modal-open="booking-modal"
+              id="hero-book-btn">
+              <span>Book a free call</span>
+            </button>
+          </div>
+
+          <!-- DRAFT: supporting line not in brief, confirm with Imran -->
+          <p class="hero-call-subtext">Free 20-minute call. No cost, no pressure.</p>
+
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ====================================================================
+         SECTION 3: The Problem (Photo/Text Split, Comparison Bar & 2 Stats)
+         ==================================================================== -->
+    <section class="section-made-in-india screen-section" id="the-problem">
+
+      <!-- Split Row: Text Left, Photo Right -->
+      <div class="made-text-col">
+        <div class="made-text-content">
+
+
+          <h2 class="made-headline">Indian hands do the work. Someone else's name earns the money.</h2>
+
+          <div class="made-hindi">बनाया हिंदुस्तान ने, नाम किसी और का।</div>
+
+          <p class="made-lead-narrative">
+            In Kolhapur, artisans make chappals for ₹300 to ₹1,500. A famous foreign fashion brand showed almost the
+            same chappal in Milan, priced at about ₹1.2 lakh.
+          </p>
+
+          <div class="made-deserve-bar" aria-hidden="true"></div>
+          <div class="made-deserve-line">
+            Your work deserves your name on it.
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Right: Full-Bleed Craft Photo Panel -->
+      <div class="made-image-col">
+        <img src="assets/images/section-craft-kolhapur.webp"
+          alt="Master artisan hands handcrafting leather chappals in Kolhapur" class="made-craft-img" width="1200"
+          height="896" loading="eager">
+      </div>
+
+    </section>
+
+    <!-- Section 3 Lower Part: Comparison Bar & ONLY Two Stat Cards -->
+    <section class="section-problem-lower screen-section bg-sand" id="problem-data">
+      <div class="container">
+
+        <!-- Kolhapur vs Milan Comparison Bar -->
+        <div class="made-comparison-card">
+
+          <!-- Left: Local workshop price (Light Card) -->
+          <div class="comparison-side comparison-kolhapur">
+            <span class="comp-label">Local workshop price</span>
+            <span class="comp-price">₹300 to ₹1,500</span>
+          </div>
+
+          <!-- Centered "VS" Circle -->
+          <div class="comp-vs-badge" aria-hidden="true">VS</div>
+
+          <!-- Right: Foreign luxury label (Black Highlight) -->
+          <div class="comparison-side comparison-milan">
+            <span class="comp-label">Foreign luxury label</span>
+            <span class="comp-price">₹1,20,000</span>
+          </div>
+
+        </div>
+
+        <!-- ONLY Two Stat Cards -->
+        <div class="problem-stats-grid">
+
+          <div class="problem-stat-card">
+            <div class="problem-stat-num">1 in 3</div>
+            <div class="problem-stat-bar" aria-hidden="true"></div>
+            <p class="problem-stat-text">
+              1 in 3 rupees India earns comes from small and medium businesses like yours.
+            </p>
+          </div>
+
+          <div class="problem-stat-card">
+            <div class="problem-stat-num">Almost half</div>
+            <div class="problem-stat-bar" aria-hidden="true"></div>
+            <p class="problem-stat-text">
+              Almost half of everything India sells abroad is made by them.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 4: Same product. Two very different lives. (2 Cards Side by Side)
+         ==================================================================== -->
+    <section class="section-two-lives screen-section bg-cream" id="two-lives">
+      <div class="container">
+
+        <div class="section-header-block text-center">
+          <h2 class="section-headline">Same product. Two very different lives.</h2>
+        </div>
+
+        <div class="comparison-cards-grid">
+
+          <!-- Grey / Sand Card -->
+          <div class="comparison-card-today">
+            <span class="comparison-card-label">Without Your Brand</span>
+            <h3 class="comparison-card-headline">Today, sold under someone else's name</h3>
+            <p class="comparison-point">
+              No name on your product. The trader decides your price. You don't know who finally buys it. Every year,
+              you start again from zero.
+            </p>
+          </div>
+
+          <!-- Black Card -->
+          <div class="comparison-card-future">
+            <span class="comparison-card-label">With eRevCom</span>
+            <h3 class="comparison-card-headline">With your name, sold as your own brand</h3>
+            <p class="comparison-point">
+              Your name on every box. You set the price. You have your customers' names and numbers. Customers come
+              back, and the next order costs you less.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 5: How we help, in 3 simple steps (3 Photo Cards & Black Strip)
+         ==================================================================== -->
+    <section class="section-how-we-help screen-section bg-sand" id="how-we-help">
+      <div class="container">
+
+        <div class="section-header-block text-center">
+          <h2 class="section-headline">How we help, in 3 simple steps</h2>
+        </div>
+
+        <div class="help-steps-row">
+
+          <!-- Step 1 -->
+          <div class="help-step-col-card">
+            <div class="help-step-media-thumb">
+              <img src="assets/images/how-step1-brand.jpg"
+                alt="Tailor-owner attaching a plain kraft paper tag with twine to a folded kurta"
+                class="help-step-img-thumb" loading="eager" width="1600" height="1200">
+            </div>
+            <div class="help-step-body">
+              <span class="help-step-badge">Step 1</span>
+              <h3 class="help-step-title">1. We build your brand</h3>
+              <p class="help-step-desc">
+                A name, look and story people remember. Your own online shop, built and run for you, where customers buy
+                directly with cash on delivery, easy returns and quick support.
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="help-step-col-card">
+            <div class="help-step-media-thumb">
+              <img src="assets/images/how-step2-customers.jpg"
+                alt="Artisan hands photographing handcrafted clothing using a smartphone" class="help-step-img-thumb"
+                loading="eager" width="1600" height="1200">
+            </div>
+            <div class="help-step-body">
+              <span class="help-step-badge">Step 2</span>
+              <h3 class="help-step-title">2. We bring customers to you</h3>
+              <p class="help-step-desc">
+                Social media, search, ads and content that send buyers to your shop. We use marketplaces too, but as one
+                channel, not the only one.
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="help-step-col-card">
+            <div class="help-step-media-thumb">
+              <img src="assets/images/how-step3-return.jpg"
+                alt="Customer hands opening a kraft parcel to lift out ordered craft products"
+                class="help-step-img-thumb" loading="eager" width="1600" height="1200">
+            </div>
+            <div class="help-step-body">
+              <span class="help-step-badge">Step 3</span>
+              <h3 class="help-step-title">3. We help them come back</h3>
+              <p class="help-step-desc">
+                Your own customer list, a brand community, offers and reviews, so the next order costs you less.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Black Strip Below -->
+        <div class="help-closing-banner">
+          <h3 class="help-closing-tagline">Your brand. Your shop. Your customers. For good.</h3>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 6: Three ways to sell online. Only one builds your name.
+         ==================================================================== -->
+    <section class="section-three-ways screen-section bg-cream" id="three-ways">
+      <div class="container">
+
+        <div class="section-header-block text-center">
+          <h2 class="section-headline">Three ways to sell online. Only one builds your name.</h2>
+          <span class="hero-hindi">दुकान किराए की हो सकती है, ग्राहक अपना होना चाहिए।</span>
+        </div>
+
+        <div class="three-ways-grid">
+
+          <!-- Card 1: Online Marketplaces -->
+          <div class="three-ways-card">
+            <span class="three-ways-label">Online marketplaces</span>
+            <h3 class="three-ways-headline">They rent you customers.</h3>
+            <p class="three-ways-desc">
+              You get orders, but the customer stays theirs. Stop paying and the orders stop.
+            </p>
+          </div>
+
+          <!-- Card 2: Software Tools -->
+          <div class="three-ways-card">
+            <span class="three-ways-label">Software tools</span>
+            <h3 class="three-ways-headline">They give you software.</h3>
+            <p class="three-ways-desc">
+              You still have to learn it, run it and bring in the customers yourself.
+            </p>
+          </div>
+
+          <!-- Card 3: eRevCom (Yellow Card) -->
+          <div class="three-ways-card three-ways-card-erev">
+            <span class="three-ways-label">eRevCom</span>
+            <h3 class="three-ways-headline">We build your name, with you.</h3>
+            <p class="three-ways-desc">
+              Your brand, your website and your customers, built and run together. You stay the owner.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 7: If you make it, we can help you name it. & Towns Strip
+         ==================================================================== -->
+    <section class="section-trades screen-section bg-sand" id="trades">
+      <div class="container">
+
+        <div class="section-header-block text-center">
+          <h2 class="section-headline">If you make it, we can help you name it.</h2>
+          <p class="trades-intro-line">
+            Here are some of the trades we help. Don't see yours? Message us and we'll tell you honestly if we can help.
+          </p>
+        </div>
+
+        <div class="trades-grid">
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Clothing and ethnic wear</h3>
+            <p class="trade-card-examples">kurtas, sarees, t-shirts</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Home and kitchen</h3>
+            <p class="trade-card-examples">utensils, storage, decor</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Pottery and ceramics</h3>
+            <p class="trade-card-examples">cups, plates, planters</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Handicrafts and art</h3>
+            <p class="trade-card-examples">brass, wood, bamboo, block print</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Furniture and woodwork</h3>
+            <p class="trade-card-examples">solid wood, cane, carved furniture</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Food and snacks</h3>
+            <p class="trade-card-examples">pickles, sweets, masalas, namkeen</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Tea, coffee and farm produce</h3>
+            <p class="trade-card-examples">honey, millets, dry fruits</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Leather bags and footwear</h3>
+            <p class="trade-card-examples">shoes, wallets, belts, travel bags</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Jewellery and accessories</h3>
+            <p class="trade-card-examples">silver, imitation, beads, fashion jewellery</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Beauty and personal care</h3>
+            <p class="trade-card-examples">soaps, oils, skincare</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Toys and games</h3>
+            <p class="trade-card-examples">wooden toys, board games, educational sets</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Stationery and gifts</h3>
+            <p class="trade-card-examples">journals, handmade paper, corporate gifts</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Pet products</h3>
+            <p class="trade-card-examples">treats, grooming essentials, accessories</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Herbal and wellness products</h3>
+            <p class="trade-card-examples">ayurvedic blends, extracts, wellness teas</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Chemicals and cleaning products</h3>
+            <p class="trade-card-examples">safe cleaners, home hygiene, laundry care</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">School and lab supplies</h3>
+            <p class="trade-card-examples">instruments, kits, student materials</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Tools and hardware</h3>
+            <p class="trade-card-examples">hand tools, fittings, builder hardware</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Auto parts and accessories</h3>
+            <p class="trade-card-examples">seat covers, care products, spares</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Lighting and electricals</h3>
+            <p class="trade-card-examples">lamps, artisanal lights, fixtures</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Packaging and printing</h3>
+            <p class="trade-card-examples">boxes, bags, custom printed labels</p>
+          </div>
+
+          <!-- Card 21: Something else? -->
+          <a href="#contact" class="trade-card trade-card-other">
+            <h3 class="trade-card-name">Something else?</h3>
+            <span class="trade-card-link-text">Tell us what you make &rarr;</span>
+          </a>
+
+        </div>
+
+        <!-- Towns Strip Below -->
+        <div class="towns-strip-block">
+          <div class="towns-strip-header text-center">
+            <h3 class="towns-strip-headline">Your town is famous. Your name can be too.</h3>
+            <span class="hero-hindi">शहर मशहूर है, अब नाम भी मशहूर हो।</span>
+          </div>
+
+          <div class="towns-chips-container">
+            <span class="town-chip">Moradabad <span class="town-chip-craft">(brass)</span></span>
+            <span class="town-chip">Jamnagar <span class="town-chip-craft">(brass parts)</span></span>
+            <span class="town-chip">Aligarh <span class="town-chip-craft">(locks)</span></span>
+            <span class="town-chip">Tiruppur <span class="town-chip-craft">(knitwear)</span></span>
+            <span class="town-chip">Ludhiana <span class="town-chip-craft">(hosiery, woollens)</span></span>
+            <span class="town-chip">Surat <span class="town-chip-craft">(sarees)</span></span>
+            <span class="town-chip">Varanasi <span class="town-chip-craft">(silk)</span></span>
+            <span class="town-chip">Kanchipuram <span class="town-chip-craft">(silk)</span></span>
+            <span class="town-chip">Lucknow <span class="town-chip-craft">(chikankari)</span></span>
+            <span class="town-chip">Panipat <span class="town-chip-craft">(home textiles)</span></span>
+            <span class="town-chip">Karur <span class="town-chip-craft">(home textiles)</span></span>
+            <span class="town-chip">Pochampally <span class="town-chip-craft">(ikat)</span></span>
+            <span class="town-chip">Bhagalpur <span class="town-chip-craft">(tussar silk)</span></span>
+            <span class="town-chip">Srinagar <span class="town-chip-craft">(pashmina)</span></span>
+            <span class="town-chip">Jaipur <span class="town-chip-craft">(block print)</span></span>
+            <span class="town-chip">Khurja <span class="town-chip-craft">(pottery)</span></span>
+            <span class="town-chip">Firozabad <span class="town-chip-craft">(glass bangles)</span></span>
+            <span class="town-chip">Jaipur <span class="town-chip-craft">(blue pottery)</span></span>
+            <span class="town-chip">Morbi <span class="town-chip-craft">(ceramic tiles)</span></span>
+            <span class="town-chip">Kanpur <span class="town-chip-craft">(leather)</span></span>
+            <span class="town-chip">Agra <span class="town-chip-craft">(shoes)</span></span>
+            <span class="town-chip">Kolhapur <span class="town-chip-craft">(chappals)</span></span>
+            <span class="town-chip">Ambur <span class="town-chip-craft">(leather)</span></span>
+            <span class="town-chip">Saharanpur <span class="town-chip-craft">(wood carving)</span></span>
+            <span class="town-chip">Jodhpur <span class="town-chip-craft">(furniture)</span></span>
+            <span class="town-chip">Channapatna <span class="town-chip-craft">(toys)</span></span>
+            <span class="town-chip">Kondapalli <span class="town-chip-craft">(toys)</span></span>
+            <span class="town-chip">Mysuru <span class="town-chip-craft">(sandalwood, incense)</span></span>
+            <span class="town-chip">Bhadohi <span class="town-chip-craft">(carpets)</span></span>
+            <span class="town-chip">Mirzapur <span class="town-chip-craft">(carpets)</span></span>
+            <span class="town-chip">Jalandhar <span class="town-chip-craft">(sports goods)</span></span>
+            <span class="town-chip">Meerut <span class="town-chip-craft">(sports goods)</span></span>
+            <span class="town-chip">Sivakasi <span class="town-chip-craft">(fireworks, printing)</span></span>
+            <span class="town-chip">Rajkot <span class="town-chip-craft">(engineering, imitation
+                jewellery)</span></span>
+            <span class="town-chip">Surat <span class="town-chip-craft">(diamonds)</span></span>
+            <span class="town-chip">Hyderabad <span class="town-chip-craft">(pearls)</span></span>
+            <span class="town-chip">Jaipur <span class="town-chip-craft">(gems)</span></span>
+            <span class="town-chip">Bikaner <span class="town-chip-craft">(bhujia)</span></span>
+            <span class="town-chip">Agra <span class="town-chip-craft">(petha)</span></span>
+            <span class="town-chip">Mathura <span class="town-chip-craft">(peda)</span></span>
+            <span class="town-chip">Ratlam <span class="town-chip-craft">(sev)</span></span>
+            <span class="town-chip">Tirunelveli <span class="town-chip-craft">(halwa)</span></span>
+            <span class="town-chip">Darjeeling <span class="town-chip-craft">(tea)</span></span>
+            <span class="town-chip">Assam <span class="town-chip-craft">(tea)</span></span>
+          </div>
+
+          <p class="towns-closing-line">
+            Is your town here? <a href="https://wa.me/919773694795?text=Hi%20eRevCom" target="_blank"
+              rel="noopener noreferrer" class="towns-wa-link">Message us &nearr;</a>
+          </p>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 8: Which one are you? (6 Cards)
+         ==================================================================== -->
+    <section class="section-which-one screen-section bg-cream" id="which-one">
+      <div class="container">
+
+        <div class="section-header-block text-center">
+          <h2 class="section-headline">Which one are you?</h2>
+        </div>
+
+        <div class="which-one-grid">
+
+          <!-- Card 1 -->
+          <div class="which-one-card">
+            <h3 class="which-one-title">I make it. Traders sell it.</h3>
+            <p class="which-one-desc">
+              We help you start selling directly to customers under your own name. Your trader orders carry on.
+            </p>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="which-one-card">
+            <h3 class="which-one-title">I sell on online marketplaces, but I don't know my customers.</h3>
+            <p class="which-one-desc">
+              We build your own website and customer list, so marketplaces become one channel, not your whole business.
+            </p>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="which-one-card">
+            <h3 class="which-one-title">I make products for other brands.</h3>
+            <p class="which-one-desc">
+              We help you launch your own brand, so your best work carries your name too.
+            </p>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="which-one-card">
+            <h3 class="which-one-title">I have a shop and want to sell online.</h3>
+            <p class="which-one-desc">
+              We set up your online shop, with orders on WhatsApp, payments and delivery, one step at a time.
+            </p>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="which-one-card">
+            <h3 class="which-one-title">My family business has a story nobody tells.</h3>
+            <p class="which-one-desc">
+              We turn your story into a brand people remember and trust.
+            </p>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="which-one-card">
+            <h3 class="which-one-title">Not sure which one you are?</h3>
+            <p class="which-one-desc">
+              Tell us what you make. We'll tell you honestly if and how we can help.
+            </p>
+          </div>
+
+        </div>
+
+        <a href="https://wa.me/919773694795?text=Hi%20eRevCom" class="btn btn-primary which-one-btn" target="_blank"
+          rel="noopener noreferrer" aria-label="WhatsApp us">
+          <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4-.1-.5s-.7-1.7-.9-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.4 5L2 22l5.2-1.4c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.9-1.4-1.4-3-1.4-4.7 0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.7-8.5 8.7z" />
+          </svg>
+          <span>WhatsApp us</span>
+          <span>&nearr;</span>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 9: Black Invitation Band
+         ==================================================================== -->
+    <section class="section-invitation-band screen-section" id="invitation">
+      <div class="container">
+
+        <div class="invitation-band-content">
+          <div class="invitation-text-wrap">
+            <h2 class="invitation-headline">Want to see how we've built businesses like yours?</h2>
+            <p class="invitation-desc">
+              Tell us what you make. On a free call, we'll show you real examples from your kind of business.
+            </p>
+          </div>
+
+          <div class="invitation-action">
+            <a href="https://wa.me/919773694795?text=Hi%20eRevCom" class="btn btn-primary" target="_blank"
+              rel="noopener noreferrer" aria-label="WhatsApp us">
+              <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4-.1-.5s-.7-1.7-.9-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.4 5L2 22l5.2-1.4c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.9-1.4-1.4-3-1.4-4.7 0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.7-8.5 8.7z" />
+              </svg>
+              <span>WhatsApp us</span>
+              <span>&nearr;</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 10: Questions owners ask us (4 FAQ Cards & Link to FAQ Page)
+         ==================================================================== -->
+    <section class="section-home-faq screen-section bg-cream" id="home-faq">
+      <div class="container">
+
+        <div class="section-header-block text-center">
+          <h2 class="section-headline">Questions owners ask us</h2>
+        </div>
+
+        <div class="home-faq-grid">
+
+          <div class="home-faq-card">
+            <h3 class="home-faq-q">Do I have to stop selling to my traders?</h3>
+            <p class="home-faq-a">
+              No. Your trader orders carry on. We add your own direct channel next to them.
+            </p>
+          </div>
+
+          <div class="home-faq-card">
+            <h3 class="home-faq-q">Do I need to know computers or social media?</h3>
+            <p class="home-faq-a">
+              No. We handle the website, the marketing and the customer care. You keep making.
+            </p>
+          </div>
+
+          <div class="home-faq-card">
+            <h3 class="home-faq-q">Will I lose my sales on online marketplaces?</h3>
+            <p class="home-faq-a">
+              No. We use marketplaces too, as one channel. Just not the only one.
+            </p>
+          </div>
+
+          <div class="home-faq-card">
+            <h3 class="home-faq-q">What do I need to start?</h3>
+            <p class="home-faq-a">
+              Your products, and a WhatsApp chat with us. We'll tell you the next step.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="home-faq-footer text-center">
+          <a href="faq.html" class="home-faq-link">
+            <span>Have more questions? Read our full FAQ</span>
+            <span>&rarr;</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 11: Final Call (2-Column Split: What You Own / Form, & 4 Points)
+         ==================================================================== -->
+    <!-- =======================================================================
+         SECTION: Final Call (Your next customer should know your name.)
+         ======================================================================= -->
+    <section class="section-final-call screen-section bg-sand" id="contact">
+      <div class="container">
+
+        <!-- Heading block first, full width above the columns and centred -->
+        <div class="final-call-header-block text-center">
+          <h2 class="final-call-title">Your next customer should know your name.</h2>
+          <span class="hero-hindi">अगला ग्राहक आपके नाम से आए।</span>
+          <p class="final-call-desc">
+            A free 20-minute call. Tell us what you make, and we'll show you how to sell it directly.
+          </p>
+        </div>
+
+        <!-- Two columns on desktop (5fr / 7fr, 32px gap, align-items: start) -->
+        <div class="final-call-columns final-call-split-grid">
+
+          <!-- LEFT: the black "What you own" box -->
+          <div class="final-call-left-col">
+            <div class="what-you-own-card">
+              <h3 class="what-you-own-title">What you own</h3>
+              <ul class="what-you-own-list">
+                <li class="what-you-own-item">
+                  <span class="what-you-own-check">✓</span>
+                  <span class="what-you-own-text">Your brand</span>
+                </li>
+                <li class="what-you-own-item">
+                  <span class="what-you-own-check">✓</span>
+                  <span class="what-you-own-text">Your online shop</span>
+                </li>
+                <li class="what-you-own-item">
+                  <span class="what-you-own-check">✓</span>
+                  <span class="what-you-own-text">Your customer list</span>
+                </li>
+                <li class="what-you-own-item">
+                  <span class="what-you-own-check">✓</span>
+                  <span class="what-you-own-text">Your brand community</span>
+                </li>
+              </ul>
+              <div class="what-you-own-divider"></div>
+              <p class="what-you-own-footer-line">You stay the owner.</p>
+            </div>
+          </div>
+
+          <!-- RIGHT: the form card -->
+          <div class="final-call-right-col">
+
+            <!-- Shared form: edit all copies together. Form needs a delivery method before launch. -->
+            <div class="lead-form" id="contact-form">
+              <h3 class="lead-form__title">Tell us what you make</h3>
+
+              <form id="lead-form-home" class="lead-form__form" novalidate autocomplete="on">
+                <input type="hidden" name="source_page" value="home">
+
+                <div class="lead-form__group">
+                  <label for="lead-name-home" class="lead-form__label">
+                    <span>Your name</span>
+                    <span class="lead-form__required">*</span>
+                  </label>
+                  <input type="text" id="lead-name-home" name="name" class="lead-form__input"
+                    placeholder="e.g. Rajesh Sharma" required aria-describedby="lead-name-error-home">
+                  <span class="lead-form__error" id="lead-name-error-home" data-error-for="name" aria-live="polite">Please enter your name.</span>
+                </div>
+
+                <div class="lead-form__group">
+                  <label for="lead-phone-home" class="lead-form__label">
+                    <span>Phone or WhatsApp number</span>
+                    <span class="lead-form__required">*</span>
+                  </label>
+                  <input type="tel" id="lead-phone-home" name="phone" class="lead-form__input"
+                    placeholder="e.g. +91 98765 43210" required aria-describedby="lead-phone-error-home">
+                  <span class="lead-form__error" id="lead-phone-error-home" data-error-for="phone" aria-live="polite">Please enter a valid phone or WhatsApp number.</span>
+                </div>
+
+                <div class="lead-form__group">
+                  <label for="lead-craft-home" class="lead-form__label">
+                    <span>What do you make?</span>
+                  </label>
+                  <input type="text" id="lead-craft-home" name="craft" class="lead-form__input"
+                    placeholder="e.g. Pottery, Kurtas, Chemicals, Leather">
+                </div>
+
+                <div class="lead-form__group">
+                  <label for="lead-town-home" class="lead-form__label">
+                    <span>Your town</span>
+                    <span class="lead-form__optional">(optional)</span>
+                  </label>
+                  <input type="text" id="lead-town-home" name="town" class="lead-form__input"
+                    placeholder="e.g. Khurja, Jaipur, Surat">
+                </div>
+
+                <div class="lead-form__group">
+                  <label for="lead-preference-home" class="lead-form__label">
+                    <span>How would you like us to reach you?</span>
+                  </label>
+                  <select id="lead-preference-home" name="preference" class="lead-form__select">
+                    <option value="WhatsApp">WhatsApp</option>
+                    <option value="Phone call">Phone call</option>
+                  </select>
+                </div>
+
+                <button type="submit" class="lead-form__submit">
+                  <span>Book a free call &rarr;</span>
+                </button>
+
+                <!-- DRAFT: consent line not in brief, confirm with Imran -->
+                <p class="lead-form__consent">
+                  By booking you agree to our <a href="privacy-policy.html">Privacy Policy</a>.
+                </p>
+
+                <p class="lead-form__privacy">
+                  A real team member messages you directly. No spam.
+                </p>
+              </form>
+
+              <div class="lead-form__thanks" id="lead-thanks-home" role="alert" aria-live="polite">
+                <div class="lead-form__thanks-badge" aria-hidden="true">&#x2713;</div>
+                <h4 class="lead-form__thanks-title">Thank you.</h4>
+                <p class="lead-form__thanks-desc">
+                  We'll get back to you soon.
+                </p>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Then the four points -->
+        <div class="final-call-four-points-wrap">
+          <div class="reassurance-grid">
+            <div class="reassurance-item">
+              <p class="reassurance-text">We've built and run online brands ourselves.</p>
+            </div>
+            <div class="reassurance-item">
+              <p class="reassurance-text">One team for everything: brand, website, marketing and customer care.</p>
+            </div>
+            <div class="reassurance-item">
+              <p class="reassurance-text">We talk in simple numbers: orders, profit and repeat customers.</p>
+            </div>
+            <div class="reassurance-item">
+              <p class="reassurance-text">You stay the owner: your brand, your shop, your customer list.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" id="site-footer">
+    <div class="container footer-container">
+
+      <div class="footer-top-grid">
+        <!-- 1. Brand Column -->
+        <div class="footer-col-brand">
+          <a href="index.html" class="footer-logo-link" aria-label="eRevCom Homepage">
+            <!-- DRAFT: Request design team for a proper wordmark-only SVG logo -->
+            <img src="assets/logo-yellow.png?v=2" alt="eRevCom" class="footer-logo-img">
+          </a>
+          <p class="footer-brand-motto">
+            नाम आपका, ग्राहक आपके।
+          </p>
+          <p class="footer-brand-sub">
+            Make it. Name it. Own it.
+          </p>
+        </div>
+
+        <!-- 2. Navigation Column -->
+        <div class="footer-col-nav">
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-links-list">
+            <li><a href="our-services.html">Our Services</a></li>
+            <li><a href="our-work.html">Our Work</a></li>
+            <li><a href="how-we-work.html">How We Work</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- 3. Direct Action Column -->
+        <div class="footer-col-cta">
+          <h4 class="footer-heading">Direct Contact</h4>
+          <p class="footer-cta-desc">
+            Talk directly to our founding team on WhatsApp about your craft and products.
+          </p>
+          <a href="https://wa.me/919773694795?text=Hi%20eRevCom"
+             class="btn-footer-whatsapp"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="WhatsApp us">
+            <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4-.1-.5s-.7-1.7-.9-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.4 5L2 22l5.2-1.4c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.9-1.4-1.4-3-1.4-4.7 0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.7-8.5 8.7z"/>
+            </svg>
+            <span>WhatsApp us</span>
+            <span>&nearr;</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom-bar">
+        <div class="footer-legal-group">
+          <!-- DRAFT: company name not in brief, confirm legal name with Imran -->
+          <p class="footer-copy-text">&copy; 2026 eRevCom Technologies. Built for India's makers, manufacturers and craftspeople.</p>
+          <nav class="footer-legal-links" aria-label="Legal">
+            <a href="privacy-policy.html" class="footer-legal-link">Privacy Policy</a>
+            <a href="terms.html" class="footer-legal-link">Terms &amp; Conditions</a>
+          </nav>
+        </div>
+        <!-- DRAFT: positioning copy not in brief, confirm with Imran -->
+        <p class="footer-note-text">No middlemen. You own your brand, your store, and your customer relationships.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       Booking Calendar Pop-up Modal Component
+       ====================================================================== -->
+  <div id="booking-modal" class="booking-modal-backdrop" role="dialog" aria-modal="true"
+    aria-labelledby="booking-modal-title" hidden>
+    <div class="booking-modal-dialog">
+
+      <!-- Modal Header -->
+      <header class="booking-modal-header">
+        <div class="booking-step-badge">
+          <span class="booking-step-dot" aria-hidden="true"></span>
+          <span class="booking-step-text">Step 1 of 3</span>
+        </div>
+        <button type="button" class="booking-close-btn" aria-label="Close booking pop-up">
+          &times;
+        </button>
+      </header>
+
+      <!-- Modal Body -->
+      <div class="booking-modal-body">
+
+        <!-- Step 1: Date & Time Selection -->
+        <div id="booking-step-1" class="booking-step-view is-visible">
+          <h2 id="booking-modal-title" class="booking-view-title">Choose a time for your free call</h2>
+          <p class="booking-view-subtitle">A 20-minute call. Times are shown in Indian time (IST).</p>
+
+          <div class="booking-step1-grid">
+            <!-- Calendar Box -->
+            <div class="booking-calendar-box">
+              <div class="calendar-month-bar">
+                <button type="button" id="booking-prev-month" class="calendar-nav-btn"
+                  aria-label="Previous month">&larr;</button>
+                <span id="booking-month-label" class="calendar-month-label">November 2026</span>
+                <button type="button" id="booking-next-month" class="calendar-nav-btn"
+                  aria-label="Next month">&rarr;</button>
+              </div>
+
+              <!-- Day of Week Headers (Mon-Sun) -->
+              <div class="calendar-days-header" aria-hidden="true">
+                <span>Mon</span>
+                <span>Tue</span>
+                <span>Wed</span>
+                <span>Thu</span>
+                <span>Fri</span>
+                <span>Sat</span>
+                <span>Sun</span>
+              </div>
+
+              <!-- Day Cells Grid -->
+              <div id="booking-days-grid" class="calendar-days-grid" role="grid"></div>
+            </div>
+
+            <!-- Time Slots Column -->
+            <div class="booking-slots-box">
+              <h3 id="booking-slots-header" class="booking-slots-header">Available times:</h3>
+              <div id="booking-slots-container"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 2: Your Details -->
+        <div id="booking-step-2" class="booking-step-view">
+          <h2 class="booking-view-title">Your details</h2>
+          <p class="booking-view-subtitle">Please share your name and number so we can call you.</p>
+
+          <!-- Chosen Date & Time Summary Strip -->
+          <div class="booking-summary-strip">
+            <div class="booking-summary-info">
+              <span class="booking-summary-label">Chosen call time:</span>
+              <span id="booking-summary-time" class="booking-summary-time">Tuesday, 25 Nov at 11:20 AM IST</span>
+            </div>
+            <button type="button" id="booking-change-date" class="booking-change-link">Change</button>
+          </div>
+
+          <form id="booking-details-form" class="booking-form" novalidate>
+            <div class="booking-field-group">
+              <label for="booking-name" class="booking-field-label">
+                <span>Your name</span>
+                <span style="color:#D9381E;">*</span>
+              </label>
+              <input type="text" id="booking-name" name="name" class="booking-field-input"
+                placeholder="e.g. Rajesh Sharma" required autocomplete="name">
+              <p id="booking-error-name" class="booking-error-text">Please enter your name.</p>
+            </div>
+
+            <div class="booking-field-group">
+              <label for="booking-phone" class="booking-field-label">
+                <span>WhatsApp number</span>
+                <span style="color:#D9381E;">*</span>
+              </label>
+              <input type="tel" id="booking-phone" name="phone" class="booking-field-input"
+                placeholder="10-digit mobile number" required autocomplete="tel">
+              <p id="booking-error-phone" class="booking-error-text">Please enter a valid 10-digit WhatsApp phone
+                number.</p>
+            </div>
+
+            <div class="booking-field-group">
+              <label for="booking-craft" class="booking-field-label">
+                <span>What do you make or sell?</span>
+                <span style="font-weight:400; color:var(--text-2);">(optional)</span>
+              </label>
+              <input type="text" id="booking-craft" name="craft" class="booking-field-input"
+                placeholder="e.g. Pottery, Kurtas, Packaging">
+            </div>
+          </form>
+        </div>
+
+        <!-- Step 3: Confirmation -->
+        <div id="booking-step-3" class="booking-step-view booking-confirm-view">
+          <div class="booking-confirm-icon" aria-hidden="true">&check;</div>
+          <h2 class="booking-confirm-title" id="booking-confirm-message">You're booked! We will call you.</h2>
+          <p class="booking-confirm-subline">We will also message you on WhatsApp to confirm.</p>
+        </div>
+
+      </div>
+
+      <!-- Modal Footer Actions -->
+      <footer class="booking-modal-footer">
+        <!-- Step 1 Footer -->
+        <button type="button" id="booking-step1-next" class="booking-btn-primary" disabled>
+          <span>Next &rarr;</span>
+        </button>
+
+        <!-- Step 2 Footer -->
+        <button type="button" id="booking-step2-back" class="booking-btn-secondary" style="display:none;">
+          &larr; Back
+        </button>
+        <button type="button" id="booking-step2-submit" class="booking-btn-primary" style="display:none;">
+          Book my call
+        </button>
+
+        <!-- Step 3 Footer -->
+        <button type="button" id="booking-step3-close" class="booking-btn-secondary" style="display:none;">
+          Close
+        </button>
+        <a href="https://wa.me/919773694795?text=Hi%20eRevCom" id="booking-step3-wa" class="booking-btn-primary"
+          target="_blank" rel="noopener noreferrer" style="display:none;">
+          Chat on WhatsApp &nearr;
+        </a>
+      </footer>
+
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="assets/form.js" defer></script>
+  <script src="js/booking.js" defer></script>
+</body>
+
+</html>

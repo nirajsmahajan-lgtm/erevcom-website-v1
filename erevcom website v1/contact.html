@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — Talk to eRevCom | WhatsApp &amp; Direct Call</title>
+  <meta name="description" content="Talk to eRevCom your way: WhatsApp us directly, book a free 20-minute call, or send us a message about what you make.">
+  
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg?v=2">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/logo/favicon-32.png?v=2">
+  <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png?v=2">
+
+  <!-- Shared Stylesheets -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/utilities.css">
+  <link rel="preload" as="image" href="assets/images/hero/hero-contact.webp" fetchpriority="high">
+  <!-- TEMPORARY PLACEHOLDER IMAGES: replace with real photos -->
+</head>
+<body>
+
+  <!-- ======================================================================
+       Site Header & Navigation (Shared standard across all pages)
+       ====================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="nav-container">
+
+      <!-- 1. Left: Brand Logo -->
+      <div class="nav-brand">
+        <a href="index.html" class="nav-logo-link" aria-label="eRevCom Homepage">
+          <!-- DRAFT: Request design team for a proper wordmark-only SVG logo -->
+          <img src="assets/logo-yellow.png?v=2" alt="eRevCom" class="nav-logo-img">
+        </a>
+      </div>
+
+      <!-- 2. Center: Navigation Links -->
+      <nav class="nav-desktop-menu" aria-label="Main Navigation">
+        <ul class="nav-link-list">
+          <li class="nav-item"><a href="our-services.html" class="nav-link">Our Services</a></li>
+          <li class="nav-item"><a href="our-work.html" class="nav-link">Our Work</a></li>
+          <li class="nav-item"><a href="how-we-work.html" class="nav-link">How We Work</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="faq.html" class="nav-link">FAQ</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link is-active" aria-current="page">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <!-- 3. Right: Yellow WhatsApp Button & Mobile Toggle -->
+      <div class="nav-actions">
+        <a href="https://wa.me/919773694795?text=Hi%20eRevCom"
+           class="btn-whatsapp-nav"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="WhatsApp us">
+          <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4-.1-.5s-.7-1.7-.9-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.4 5L2 22l5.2-1.4c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.9-1.4-1.4-3-1.4-4.7 0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.7-8.5 8.7z"/>
+          </svg>
+          <span>WhatsApp us</span>
+          <span class="arrow-icon">&nearr;</span>
+        </a>
+
+        <!-- Hamburger Button for Mobile -->
+        <button class="nav-toggle-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+          <span class="hamburger-line line-1"></span>
+          <span class="hamburger-line line-2"></span>
+          <span class="hamburger-line line-3"></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Mobile Backdrop Overlay -->
+  <div class="mobile-nav-backdrop" id="mobile-nav-backdrop"></div>
+
+  <!-- Mobile Collapsed Navigation Drawer -->
+  <aside class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile Navigation Menu">
+    <div class="mobile-drawer-header">
+      <img src="assets/logo-yellow.png?v=2" alt="eRevCom" class="mobile-drawer-logo">
+      <button class="mobile-drawer-close" aria-label="Close navigation menu">&times;</button>
+    </div>
+
+    <nav class="mobile-nav-links">
+      <a href="our-services.html" class="mobile-nav-link"><span>Our Services</span><span class="nav-arrow">&rarr;</span></a>
+      <a href="our-work.html" class="mobile-nav-link"><span>Our Work</span><span class="nav-arrow">&rarr;</span></a>
+      <a href="how-we-work.html" class="mobile-nav-link"><span>How We Work</span><span class="nav-arrow">&rarr;</span></a>
+      <a href="about.html" class="mobile-nav-link"><span>About</span><span class="nav-arrow">&rarr;</span></a>
+      <a href="faq.html" class="mobile-nav-link"><span>FAQ</span><span class="nav-arrow">&rarr;</span></a>
+      <a href="contact.html" class="mobile-nav-link is-active" aria-current="page"><span>Contact Us</span><span class="nav-arrow">&rarr;</span></a>
+    </nav>
+
+    <div class="mobile-drawer-cta">
+      <a href="https://wa.me/919773694795?text=Hi%20eRevCom"
+         class="btn-whatsapp-mobile-drawer"
+         target="_blank"
+         rel="noopener noreferrer">
+        <svg class="icon-wa" viewBox="0 0 24 24" style="width: 20px; height: 20px; fill: currentColor;" aria-hidden="true">
+          <path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4-.1-.5s-.7-1.7-.9-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.4 5L2 22l5.2-1.4c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.9-1.4-1.4-3-1.4-4.7 0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.7-8.5 8.7z"/>
+        </svg>
+        <span>WhatsApp us</span>
+        <span>&nearr;</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- Sticky WhatsApp Button on Mobile -->
+  <a href="https://wa.me/919773694795?text=Hi%20eRevCom" 
+     class="btn-sticky-mobile-whatsapp" 
+     target="_blank" 
+     rel="noopener noreferrer" 
+     aria-label="WhatsApp us">
+    <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4-.1-.5s-.7-1.7-.9-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.4 5L2 22l5.2-1.4c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.9-1.4-1.4-3-1.4-4.7 0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.7-8.5 8.7z"/>
+    </svg>
+    <span>WhatsApp us</span>
+  </a>
+
+  <main id="main-content">
+
+    <!-- ====================================================================
+         SECTION 1: Hero Header
+         ==================================================================== -->
+    <section class="hero section-hero screen-section" id="hero">
+      
+      <!-- Media Background Layer -->
+      <div class="hero-media" aria-hidden="true">
+        <picture>
+          <source media="(max-width: 768px)" srcset="assets/images/hero/hero-contact-mobile.webp">
+          <img src="assets/images/hero/hero-contact.webp" 
+               alt="Artisan wooden workbench with a smartphone alongside traditional craft tools and parcels" 
+               class="hero-media-asset" 
+               width="1920" 
+               height="1072" 
+               fetchpriority="high">
+        </picture>
+        <div class="hero-overlay"></div>
+      </div>
+
+      <!-- Hero Centred Content Layer -->
+      <div class="container hero-container">
+        <div class="hero-content">
+          
+          <h1 class="hero-title">Your next customer should know your name.</h1>
+          <span class="hero-hindi">अगला ग्राहक आपके नाम से आए।</span>
+          
+          <p class="hero-desc">
+            A free 20-minute call. Tell us what you make, and we'll show you how to sell it directly.
+          </p>
+
+          <div class="hero-actions">
+            <a href="https://wa.me/919773694795?text=Hi%20eRevCom" 
+               class="btn btn-primary" 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               aria-label="WhatsApp us">
+              <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4-.1-.5s-.7-1.7-.9-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.4 5L2 22l5.2-1.4c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.9-1.4-1.4-3-1.4-4.7 0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.7-8.5 8.7z"/>
+              </svg>
+              <span>WhatsApp us</span>
+              <span>&nearr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 2: Talk to Us Your Way (WhatsApp Card & Form) - Background: Cream
+         ==================================================================== -->
+    <section class="contact-section bg-cream" id="reach-us">
+      <div class="container">
+        
+        <div class="section-header-block">
+          <h2 class="section-headline">Talk to us your way</h2>
+        </div>
+
+        <div class="contact-grid-wrapper">
+          
+          <!-- LEFT COLUMN: WhatsApp Card (Full Column) -->
+          <div class="contact-wa-card">
+            <div class="wa-card-header">
+              <div class="contact-wa-badge-row">
+                <div class="contact-wa-icon-pill" aria-hidden="true">
+                  <svg class="icon-wa" viewBox="0 0 24 24" style="width: 20px; height: 20px; fill: currentColor;" aria-hidden="true">
+                    <path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4-.1-.5s-.7-1.7-.9-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.4 5L2 22l5.2-1.4c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.9-1.4-1.4-3-1.4-4.7 0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.7-8.5 8.7z"/>
+                  </svg>
+                </div>
+                <span class="contact-wa-badge-text">WhatsApp First</span>
+              </div>
+              
+              <h3 class="contact-wa-title">WhatsApp us</h3>
+              <p class="contact-wa-desc">
+                Tell us what you make and we'll reply with the next step.
+              </p>
+            </div>
+
+            <!-- Short list of three things the call covers -->
+            <ul class="wa-card-checklist" role="list">
+              <li class="wa-checklist-item">
+                <svg class="wa-checklist-check" viewBox="0 0 20 20" width="20" height="20" fill="none" aria-hidden="true">
+                  <path d="M3.5 10.5L7.5 14.5L16.5 5.5" fill="none" stroke="var(--yellow)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="wa-checklist-text">Tell us what you make</span>
+              </li>
+              <li class="wa-checklist-item">
+                <svg class="wa-checklist-check" viewBox="0 0 20 20" width="20" height="20" fill="none" aria-hidden="true">
+                  <path d="M3.5 10.5L7.5 14.5L16.5 5.5" fill="none" stroke="var(--yellow)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="wa-checklist-text">We show you how to sell it directly</span>
+              </li>
+              <li class="wa-checklist-item">
+                <svg class="wa-checklist-check" viewBox="0 0 20 20" width="20" height="20" fill="none" aria-hidden="true">
+                  <path d="M3.5 10.5L7.5 14.5L16.5 5.5" fill="none" stroke="var(--yellow)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="wa-checklist-text">A free 20-minute call</span>
+              </li>
+            </ul>
+
+            <!-- Thin divider line with 32px above and below -->
+            <div class="wa-card-divider" aria-hidden="true"></div>
+
+            <!-- Upright Hindi line in yellow -->
+            <p class="wa-card-hindi">अगला ग्राहक आपके नाम से आए।</p>
+
+            <div class="wa-card-btn-wrap">
+              <a href="https://wa.me/919773694795?text=Hi%20eRevCom" 
+                 class="contact-wa-btn" 
+                 target="_blank" 
+                 rel="noopener noreferrer" 
+                 aria-label="WhatsApp us">
+                <svg class="icon-wa" viewBox="0 0 24 24" style="width: 22px; height: 22px; fill: currentColor;" aria-hidden="true">
+                  <path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4-.1-.5s-.7-1.7-.9-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.4 5L2 22l5.2-1.4c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.9-1.4-1.4-3-1.4-4.7 0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.7-8.5 8.7z"/>
+                </svg>
+                <span>WhatsApp us</span>
+                <span>&nearr;</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- RIGHT COLUMN: The Form Card -->
+          <!-- Shared form: edit all copies together. Form needs a delivery method before launch. -->
+          <div class="lead-form" id="contact-form">
+            <h3 class="lead-form__title">Tell us what you make</h3>
+
+            <form id="lead-form-contact" class="lead-form__form" novalidate autocomplete="on">
+              <input type="hidden" name="source_page" value="contact">
+
+              <div class="lead-form__group">
+                <label for="lead-name-contact" class="lead-form__label">
+                  <span>Your name</span>
+                  <span class="lead-form__required">*</span>
+                </label>
+                <input type="text" id="lead-name-contact" name="name" class="lead-form__input"
+                  placeholder="e.g. Rajesh Sharma" required aria-describedby="lead-name-error-contact">
+                <span class="lead-form__error" id="lead-name-error-contact" data-error-for="name" aria-live="polite">Please enter your name.</span>
+              </div>
+
+              <div class="lead-form__group">
+                <label for="lead-phone-contact" class="lead-form__label">
+                  <span>Phone or WhatsApp number</span>
+                  <span class="lead-form__required">*</span>
+                </label>
+                <input type="tel" id="lead-phone-contact" name="phone" class="lead-form__input"
+                  placeholder="e.g. +91 98765 43210" required aria-describedby="lead-phone-error-contact">
+                <span class="lead-form__error" id="lead-phone-error-contact" data-error-for="phone" aria-live="polite">Please enter a valid phone or WhatsApp number.</span>
+              </div>
+
+              <div class="lead-form__group">
+                <label for="lead-craft-contact" class="lead-form__label">
+                  <span>What do you make?</span>
+                </label>
+                <input type="text" id="lead-craft-contact" name="craft" class="lead-form__input"
+                  placeholder="e.g. Pottery, Kurtas, Chemicals, Leather">
+              </div>
+
+              <div class="lead-form__group">
+                <label for="lead-town-contact" class="lead-form__label">
+                  <span>Your town</span>
+                  <span class="lead-form__optional">(optional)</span>
+                </label>
+                <input type="text" id="lead-town-contact" name="town" class="lead-form__input"
+                  placeholder="e.g. Khurja, Jaipur, Surat">
+              </div>
+
+              <div class="lead-form__group">
+                <label for="lead-preference-contact" class="lead-form__label">
+                  <span>How would you like us to reach you?</span>
+                </label>
+                <select id="lead-preference-contact" name="preference" class="lead-form__select">
+                  <option value="WhatsApp">WhatsApp</option>
+                  <option value="Phone call">Phone call</option>
+                </select>
+              </div>
+
+              <button type="submit" class="lead-form__submit">
+                <span>Book a free call &rarr;</span>
+              </button>
+
+              <!-- DRAFT: consent line not in brief, confirm with Imran -->
+              <p class="lead-form__consent">
+                By booking you agree to our <a href="privacy-policy.html">Privacy Policy</a>.
+              </p>
+
+              <p class="lead-form__privacy">
+                A real team member messages you directly. No spam.
+              </p>
+            </form>
+
+            <div class="lead-form__thanks" id="lead-thanks-contact" role="alert" aria-live="polite">
+              <div class="lead-form__thanks-badge" aria-hidden="true">&#x2713;</div>
+              <h4 class="lead-form__thanks-title">Thank you.</h4>
+              <p class="lead-form__thanks-desc">
+                We'll get back to you soon.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 3: Final Reassurance Band (Slim Black Band - The 4 Points)
+         ==================================================================== -->
+    <section class="section-reassurance-band" id="reassurance">
+      <div class="container">
+        
+        <div class="reassurance-grid">
+          
+          <div class="reassurance-item">
+            <p class="reassurance-text">
+              We've built and run online brands ourselves.
+            </p>
+          </div>
+
+          <div class="reassurance-item">
+            <p class="reassurance-text">
+              One team for everything: brand, website, marketing and customer care.
+            </p>
+          </div>
+
+          <div class="reassurance-item">
+            <p class="reassurance-text">
+              We talk in simple numbers: orders, profit and repeat customers.
+            </p>
+          </div>
+
+          <div class="reassurance-item">
+            <p class="reassurance-text">
+              You stay the owner: your brand, your shop, your customer list.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================================================================
+       Site Footer (Shared standard across all pages)
+       ====================================================================== -->
+  <footer class="site-footer" id="site-footer">
+    <div class="container footer-container">
+
+      <div class="footer-top-grid">
+        <!-- 1. Brand Column -->
+        <div class="footer-col-brand">
+          <a href="index.html" class="footer-logo-link" aria-label="eRevCom Homepage">
+            <!-- DRAFT: Request design team for a proper wordmark-only SVG logo -->
+            <img src="assets/logo-yellow.png?v=2" alt="eRevCom" class="footer-logo-img">
+          </a>
+          <p class="footer-brand-motto">
+            नाम आपका, ग्राहक आपके।
+          </p>
+          <p class="footer-brand-sub">
+            Make it. Name it. Own it.
+          </p>
+        </div>
+
+        <!-- 2. Navigation Column -->
+        <div class="footer-col-nav">
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-links-list">
+            <li><a href="our-services.html">Our Services</a></li>
+            <li><a href="our-work.html">Our Work</a></li>
+            <li><a href="how-we-work.html">How We Work</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html" class="is-active" aria-current="page">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- 3. Direct Action Column -->
+        <div class="footer-col-cta">
+          <h4 class="footer-heading">Direct Contact</h4>
+          <p class="footer-cta-desc">
+            Talk directly to our founding team on WhatsApp about your craft and products.
+          </p>
+          <a href="https://wa.me/919773694795?text=Hi%20eRevCom"
+             class="btn-footer-whatsapp"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="WhatsApp us">
+            <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4-.1-.5s-.7-1.7-.9-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.4 5L2 22l5.2-1.4c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.9-1.4-1.4-3-1.4-4.7 0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.7-8.5 8.7z"/>
+            </svg>
+            <span>WhatsApp us</span>
+            <span>&nearr;</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom-bar">
+        <div class="footer-legal-group">
+          <!-- DRAFT: company name not in brief, confirm legal name with Imran -->
+          <p class="footer-copy-text">&copy; 2026 eRevCom Technologies. Built for India's makers, manufacturers and craftspeople.</p>
+          <nav class="footer-legal-links" aria-label="Legal">
+            <a href="privacy-policy.html" class="footer-legal-link">Privacy Policy</a>
+            <a href="terms.html" class="footer-legal-link">Terms &amp; Conditions</a>
+          </nav>
+        </div>
+        <!-- DRAFT: positioning copy not in brief, confirm with Imran -->
+        <p class="footer-note-text">No middlemen. You own your brand, your store, and your customer relationships.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="assets/form.js" defer></script>
+</body>
+</html>

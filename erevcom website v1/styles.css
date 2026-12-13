@@ -1,0 +1,17 @@
+/* ==========================================================================
+   eRevCom Master Shared Stylesheet
+   One colour palette defined per redesign specification
+   ========================================================================== */
+
+:root {
+  --black: #0F0E0C;
+  --yellow: #FFD400;
+  --bg: #FAF7F0;
+  --band: #F1ECE1;
+  --card: #FFFFFF;
+  --line: #D9D2C3;
+  --text: #141311;
+  --text-2: #4D4940;
+  --on-dark: #FFFFFF;
+  --on-dark-2: #E6E1D6;
+}

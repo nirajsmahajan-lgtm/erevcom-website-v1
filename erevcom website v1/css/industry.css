@@ -1,0 +1,576 @@
+/* ==========================================================================
+   Industry Pages Styling - Shared Unified Template
+   Reusable across: Pottery, Clothing, Chemicals, Leather
+   Strictly following 8px scale, alternating cream/sand/black bands
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Status Pill (In-Progress Projects)
+   -------------------------------------------------------------------------- */
+.industry-status-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-8);
+  padding: 6px 14px;
+  border-radius: var(--radius-button);
+  background-color: var(--color-brand-yellow);
+  color: var(--color-brand-black);
+  font-family: var(--font-heading);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: var(--letter-spacing-eyebrow);
+  text-transform: uppercase;
+  border: 1px solid var(--color-brand-black);
+  margin-bottom: var(--space-16);
+}
+
+.industry-status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--color-brand-black);
+}
+
+/* --------------------------------------------------------------------------
+   1. Hero Section (~60vh, dark overlay, centred text)
+   -------------------------------------------------------------------------- */
+.industry-hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 96px 0;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .industry-hero {
+    min-height: 55vh;
+    padding: 64px 0;
+  }
+}
+
+.industry-hero .hero-content {
+  max-width: 880px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.industry-hero .hero-title {
+  color: var(--on-dark);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: clamp(2rem, 3.8vw, 3.2rem);
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+  margin: 0 0 16px 0;
+  text-shadow: 0 2px 8px color-mix(in srgb, var(--black) 40%, transparent);
+}
+
+.industry-hero .hero-desc {
+  color: var(--on-dark);
+  font-family: var(--font-body);
+  font-size: clamp(1.05rem, 1.8vw, 1.2rem);
+  line-height: 1.55;
+  max-width: 680px;
+  margin: 0 auto 32px auto;
+  text-shadow: 0 1px 4px color-mix(in srgb, var(--black) 50%, transparent);
+}
+
+/* --------------------------------------------------------------------------
+   2. Section A: How Most Sell Today (2-Column Split: Sand Left / Image Right)
+   -------------------------------------------------------------------------- */
+.section-industry-today {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+  min-height: 560px;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  background-color: var(--color-sand);
+}
+
+@media (max-width: 768px) {
+  .section-industry-today {
+    grid-template-columns: 1fr;
+  }
+}
+
+.industry-today-text-col {
+  background-color: var(--color-sand);
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 96px 48px;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .industry-today-text-col {
+    justify-content: center;
+    padding: 64px 24px;
+  }
+}
+
+.industry-today-text-inner {
+  max-width: 560px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.industry-today-heading {
+  font-family: var(--font-heading);
+  font-size: clamp(1.8rem, 2.8vw, 2.4rem);
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--color-brand-black);
+  margin: 0 0 20px 0;
+}
+
+.industry-today-paragraph {
+  font-family: var(--font-body);
+  font-size: clamp(1.05rem, 1.6vw, 1.2rem);
+  line-height: 1.6;
+  color: var(--color-text-main);
+  margin: 0;
+}
+
+.industry-today-image-col {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+  min-height: 400px;
+  padding: 0;
+  margin: 0;
+}
+
+.industry-today-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0 !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* --------------------------------------------------------------------------
+   3. Section B: Where They Got Stuck (Background: Cream, 3 Cards)
+   -------------------------------------------------------------------------- */
+.section-industry-stuck {
+  background-color: var(--color-cream);
+  padding: 96px 0;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .section-industry-stuck {
+    padding: 64px 0;
+  }
+}
+
+.stuck-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-24);
+  margin-top: var(--space-48);
+}
+
+@media (max-width: 768px) {
+  .stuck-cards-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-20);
+    margin-top: var(--space-32);
+  }
+}
+
+.stuck-step-card {
+  background-color: var(--color-brand-white);
+  border-radius: var(--radius-card);
+  padding: var(--card-padding-desktop);
+  border: 1px solid var(--color-border-subtle);
+  border-top: 4px solid var(--color-brand-yellow);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 768px) {
+  .stuck-step-card {
+    padding: var(--card-padding-mobile);
+  }
+}
+
+.stuck-card-num {
+  font-family: var(--font-heading);
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: var(--color-brand-yellow);
+  line-height: 1;
+  margin-bottom: var(--space-16);
+}
+
+.stuck-card-title {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-brand-black);
+  margin: 0 0 var(--space-12) 0;
+}
+
+.stuck-card-desc {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.55;
+  color: var(--color-text-muted);
+  margin: 0;
+}
+
+/* --------------------------------------------------------------------------
+   4. Section C: What We Built (Background: Sand, 2x2 Grid)
+   -------------------------------------------------------------------------- */
+.section-industry-built {
+  background-color: var(--color-sand);
+  padding: 96px 0;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .section-industry-built {
+    padding: 64px 0;
+  }
+}
+
+.built-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-24);
+  margin-top: var(--space-48);
+}
+
+@media (max-width: 768px) {
+  .built-cards-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-20);
+    margin-top: var(--space-32);
+  }
+}
+
+.built-item-card {
+  background-color: var(--color-brand-white);
+  border-radius: var(--radius-card);
+  padding: var(--card-padding-desktop);
+  border: 1px solid var(--color-border-subtle);
+  border-top: 4px solid var(--color-brand-yellow);
+  box-shadow: var(--shadow-sm);
+}
+
+@media (max-width: 768px) {
+  .built-item-card {
+    padding: var(--card-padding-mobile);
+  }
+}
+
+.built-card-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+  margin-bottom: var(--space-12);
+}
+
+.built-check-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: var(--color-brand-yellow);
+  color: var(--color-brand-black);
+  font-weight: 800;
+  font-size: 0.85rem;
+  flex-shrink: 0;
+}
+
+.built-card-title {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-brand-black);
+  margin: 0;
+}
+
+.built-card-desc {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.55;
+  color: var(--color-text-muted);
+  margin: 0;
+}
+
+/* --------------------------------------------------------------------------
+   5. Section D: What They Own Now (Black Band, White Text, Words Only)
+   -------------------------------------------------------------------------- */
+.section-industry-own {
+  background-color: var(--color-brand-black);
+  padding: 96px 0;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .section-industry-own {
+    padding: 64px 0;
+  }
+}
+
+.own-checklist-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-20);
+  margin-top: var(--space-48);
+}
+
+@media (max-width: 1024px) {
+  .own-checklist-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .own-checklist-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-16);
+    margin-top: var(--space-32);
+  }
+}
+
+.own-check-box {
+  background: color-mix(in srgb, var(--on-dark) 5%, transparent);
+  border: 1px solid color-mix(in srgb, var(--on-dark) 12%, transparent);
+  border-radius: 12px;
+  padding: 24px 20px;
+  display: flex;
+  align-items: center;
+  gap: var(--space-16);
+}
+
+.own-check-mark {
+  color: var(--color-brand-yellow);
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.own-check-text {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--on-dark);
+  margin: 0;
+  line-height: 1.35;
+}
+
+/* --------------------------------------------------------------------------
+   Leather In-Progress Calm Card (Replaces Quote Band for Leather)
+   -------------------------------------------------------------------------- */
+.section-leather-progress {
+  background-color: var(--color-cream);
+  padding: 96px 0;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .section-leather-progress {
+    padding: 64px 0;
+  }
+}
+
+.leather-progress-card {
+  background-color: var(--color-sand);
+  border-radius: var(--radius-card);
+  padding: 48px 32px;
+  border: 1px solid var(--color-border-subtle);
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.leather-progress-title {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--color-brand-black);
+  margin: 0 0 12px 0;
+}
+
+.leather-progress-desc {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--color-text-muted);
+  max-width: 580px;
+  margin: 0;
+}
+
+/* --------------------------------------------------------------------------
+   6. Section F: Call to Action (Full-Width Black Band)
+   -------------------------------------------------------------------------- */
+.section-industry-cta {
+  background-color: var(--color-brand-black);
+  padding: 96px 0;
+  width: 100%;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .section-industry-cta {
+    padding: 64px 0;
+  }
+}
+
+.industry-cta-content {
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.industry-cta-title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.85rem, 3.2vw, 2.6rem);
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--on-dark);
+  margin: 0 0 16px 0;
+}
+
+.industry-cta-desc {
+  font-family: var(--font-body);
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: var(--on-dark);
+  max-width: 580px;
+  margin: 0 0 32px 0;
+}
+
+/* --------------------------------------------------------------------------
+   7. Section G: More Industry Stories (Background: Cream, 3 Cards)
+   -------------------------------------------------------------------------- */
+.section-more-stories {
+  background-color: var(--color-cream);
+  padding: 96px 0;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .section-more-stories {
+    padding: 64px 0;
+  }
+}
+
+.more-stories-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-32);
+  margin-top: var(--space-48);
+}
+
+@media (max-width: 768px) {
+  .more-stories-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-24);
+    margin-top: var(--space-32);
+  }
+}
+
+.more-story-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-brand-white);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  border: 1px solid var(--color-border-subtle);
+  box-shadow: var(--shadow-sm);
+  text-decoration: none;
+  color: inherit;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.more-story-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.more-story-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background-color: var(--color-sand);
+}
+
+.more-story-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.more-story-body {
+  padding: var(--space-24);
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.more-story-eyebrow {
+  font-family: var(--font-heading);
+  font-size: var(--font-eyebrow-size);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-eyebrow);
+  color: var(--color-clay);
+  margin-bottom: var(--space-8);
+}
+
+.more-story-title {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--color-brand-black);
+  margin: 0 0 var(--space-12) 0;
+  flex-grow: 1;
+}
+
+.more-story-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-8);
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-brand-black);
+  margin-top: auto;
+}
+
+.more-story-card:hover .more-story-link {
+  color: var(--color-clay);
+}

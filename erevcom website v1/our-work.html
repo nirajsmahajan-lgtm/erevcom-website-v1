@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Work — Industry Stories | eRevCom</title>
+  <meta name="description" content="Explore real stories of Indian makers in clothing, pottery, chemicals and leather who built their own direct-to-customer brands with eRevCom.">
+  
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg?v=2">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/logo/favicon-32.png?v=2">
+  <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png?v=2">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/stories.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/utilities.css">
+  <link rel="preload" as="image" href="assets/images/hero/hero-our-work.webp" fetchpriority="high">
+  <!-- TEMPORARY PLACEHOLDER IMAGES: replace with real photos -->
+</head>
+<body class="page-our-work">
+
+  <!-- ======================================================================
+       Site Header & Navigation (Shared standard across all pages)
+       ====================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="nav-container">
+
+      <!-- 1. Left: Brand Logo -->
+      <div class="nav-brand">
+        <a href="index.html" class="nav-logo-link" aria-label="eRevCom Homepage">
+          <!-- DRAFT: Request design team for a proper wordmark-only SVG logo -->
+          <img src="assets/logo-yellow.png?v=2" alt="eRevCom" class="nav-logo-img">
+        </a>
+      </div>
+
+      <!-- 2. Center: Navigation Links -->
+      <nav class="nav-desktop-menu" aria-label="Main Navigation">
+        <ul class="nav-link-list">
+          <li class="nav-item"><a href="our-services.html" class="nav-link">Our Services</a></li>
+          <li class="nav-item"><a href="our-work.html" class="nav-link is-active" aria-current="page">Our Work</a></li>
+          <li class="nav-item"><a href="how-we-work.html" class="nav-link">How We Work</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="faq.html" class="nav-link">FAQ</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <!-- 3. Right: Yellow WhatsApp Button & Mobile Toggle -->
+      <div class="nav-actions">
+        <a href="https://wa.me/919773694795?text=Hi%20eRevCom"
+           class="btn-whatsapp-nav"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="WhatsApp us">
+          <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4-.1-.5s-.7-1.7-.9-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.4 5L2 22l5.2-1.4c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.9-1.4-1.4-3-1.4-4.7 0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.7-8.5 8.7z"/>
+          </svg>
+          <span>WhatsApp us</span>
+          <span class="arrow-icon">&nearr;</span>
+        </a>
+
+        <!-- Hamburger Button for Mobile -->
+        <button class="nav-toggle-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+          <span class="hamburger-line line-1"></span>
+          <span class="hamburger-line line-2"></span>
+          <span class="hamburger-line line-3"></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Mobile Backdrop Overlay -->
+  <div class="mobile-nav-backdrop" id="mobile-nav-backdrop"></div>
+
+  <!-- Mobile Collapsed Navigation Drawer -->
+  <aside class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile Navigation Menu">
+    <div class="mobile-drawer-header">
+      <img src="assets/logo-yellow.png?v=2" alt="eRevCom" class="mobile-drawer-logo">
+      <button class="mobile-drawer-close" aria-label="Close navigation menu">&times;</button>
+    </div>
+
+    <nav class="mobile-nav-links">
+      <a href="our-services.html" class="mobile-nav-link"><span>Our Services</span><span class="nav-arrow">&rarr;</span></a>
+      <a href="our-work.html" class="mobile-nav-link is-active" aria-current="page"><span>Our Work</span><span class="nav-arrow">&rarr;</span></a>
+      <a href="how-we-work.html" class="mobile-nav-link"><span>How We Work</span><span class="nav-arrow">&rarr;</span></a>
+      <a href="about.html" class="mobile-nav-link"><span>About</span><span class="nav-arrow">&rarr;</span></a>
+      <a href="faq.html" class="mobile-nav-link"><span>FAQ</span><span class="nav-arrow">&rarr;</span></a>
+      <a href="contact.html" class="mobile-nav-link"><span>Contact Us</span><span class="nav-arrow">&rarr;</span></a>
+    </nav>
+
+    <div class="mobile-drawer-cta">
+      <a href="https://wa.me/919773694795?text=Hi%20eRevCom"
+         class="btn-whatsapp-mobile-drawer"
+         target="_blank"
+         rel="noopener noreferrer">
+        <svg class="icon-wa" viewBox="0 0 24 24" style="width: 20px; height: 20px; fill: currentColor;" aria-hidden="true">
+          <path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4-.1-.5s-.7-1.7-.9-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.4 5L2 22l5.2-1.4c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.9-1.4-1.4-3-1.4-4.7 0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.7-8.5 8.7z"/>
+        </svg>
+        <span>WhatsApp us</span>
+        <span>&nearr;</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- Sticky WhatsApp Button on Mobile -->
+  <a href="https://wa.me/919773694795?text=Hi%20eRevCom" 
+     class="btn-sticky-mobile-whatsapp" 
+     target="_blank" 
+     rel="noopener noreferrer" 
+     aria-label="WhatsApp us">
+    <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4-.1-.5s-.7-1.7-.9-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.4 5L2 22l5.2-1.4c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.9-1.4-1.4-3-1.4-4.7 0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.7-8.5 8.7z"/>
+    </svg>
+    <span>WhatsApp us</span>
+  </a>
+
+  <main id="main-content">
+
+    <!-- ====================================================================
+         SECTION 1: Page Hero (~50vh) - Dark Overlay Media Background
+         ==================================================================== -->
+        <!-- ====================================================================
+         SECTION 1: Hero (Whatever you make, we can help you name it.)
+         ==================================================================== -->
+    <section class="hero section-hero screen-section" id="work-hero">
+      
+      <!-- Media Background Layer -->
+      <div class="hero-media" aria-hidden="true">
+        <picture>
+          <source media="(max-width: 768px)" srcset="assets/images/hero/hero-our-work-mobile.webp">
+          <img src="assets/images/hero/hero-our-work.webp" 
+               alt="Handcrafted Indian textiles, block prints, brass vessels, and pottery" 
+               class="hero-media-asset" 
+               width="1920" 
+               height="1072" 
+               fetchpriority="high">
+        </picture>
+        <div class="hero-overlay"></div>
+      </div>
+
+      <!-- Hero Centred Content Layer -->
+      <div class="container hero-container">
+        <div class="hero-content">
+          
+          <h1 class="hero-title">Whatever you make, we can help you name it.</h1>
+          
+          <p class="hero-desc">
+            We take makers from selling anonymously to having their own direct customer base under their own brand.
+          </p>
+          
+          <div class="hero-actions">
+            <a href="https://wa.me/919773694795?text=Hi%20eRevCom" 
+               class="btn btn-primary" 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               aria-label="WhatsApp us">
+              <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4-.1-.5s-.7-1.7-.9-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.4 5L2 22l5.2-1.4c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.9-1.4-1.4-3-1.4-4.7 0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.7-8.5 8.7z"/>
+              </svg>
+              <span>WhatsApp us</span>
+              <span>&nearr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ====================================================================
+         SECTION 2: Some of our work (Client Stories Preview Grid)
+         ==================================================================== -->
+    <section class="section-some-work screen-section" id="client-stories">
+      <div class="container">
+        
+        <div class="some-work-header">
+          <h2 class="section-headline">Some of our work</h2>
+          <p class="some-work-intro">Real makers. Real brands. Here is how they got there.</p>
+        </div>
+
+        <div class="some-work-grid">
+
+          <article class="story-preview-card">
+            <div class="story-preview-media">
+              <img src="assets/images/card-pottery-home.webp" 
+                   alt="Artisan at work" 
+                   class="story-preview-img" 
+                   loading="lazy" 
+                   width="600" 
+                   height="338">
+            </div>
+            <div class="story-preview-body">
+              <span class="story-preview-tag">Pottery &amp; Home</span>
+              <h3 class="story-preview-headline">Bringing Khurja's pottery straight into Indian homes, under a Khurja name.</h3>
+              <p class="story-preview-teaser">Glazed pottery sold in bulk for generations with no town name. Now reaching homes directly with its own brand and ecommerce website.</p>
+            </div>
+          </article>
+
+          <article class="story-preview-card">
+            <div class="story-preview-media">
+              <img src="assets/images/card-clothing-ethnic.webp" 
+                   alt="Artisan at work" 
+                   class="story-preview-img" 
+                   loading="lazy" 
+                   width="600" 
+                   height="338">
+            </div>
+            <div class="story-preview-body">
+              <span class="story-preview-tag">Traditional &amp; Ethnic Wear</span>
+              <h3 class="story-preview-headline">From wholesale stock to a brand customers know by name.</h3>
+              <p class="story-preview-teaser">Makers selling to wholesalers while shops set the price. Now selling direct wedding and festival collections under their own brand.</p>
+            </div>
+          </article>
+
+          <article class="story-preview-card">
+            <div class="story-preview-media">
+              <img src="assets/images/our-work-streetwear.webp" 
+                   alt="Group of men wearing layered casual streetwear jackets, flannel shirts, and knitwear in a studio" 
+                   class="story-preview-img" 
+                   loading="lazy" 
+                   width="600" 
+                   height="338">
+            </div>
+            <div class="story-preview-body">
+              <span class="story-preview-tag">Streetwear &amp; Fashion</span>
+              <h3 class="story-preview-headline">From a small start to five shops, and now a brand of their own.</h3>
+              <p class="story-preview-teaser">Started small and grew to five shops in Delhi. Now launching their own brand.</p>
+            </div>
+          </article>
+
+          <article class="story-preview-card">
+            <div class="story-preview-media">
+              <img src="assets/images/card-chemicals-lab.webp" 
+                   alt="Artisan at work" 
+                   class="story-preview-img" 
+                   loading="lazy" 
+                   width="600" 
+                   height="338">
+            </div>
+            <div class="story-preview-body">
+              <span class="story-preview-tag">Chemicals &amp; Lab Supplies</span>
+              <h3 class="story-preview-headline">From selling only through dealers to schools, labs and hobbyists buying directly.</h3>
+              <p class="story-preview-teaser">Selling almost everything through dealers with no direct enquiries. Now reaching schools, labs and hobbyists directly through their own website.</p>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 3: Twenty-Trade Grid (Image Slots with Placeholders)
+         ==================================================================== -->
+    <section class="section-trades-grid screen-section bg-cream" id="trades-grid">
+      <div class="container">
+        
+        <div class="section-header-block text-center">
+          <h2 class="section-headline">Trades we help build</h2>
+          <p class="trades-intro-line">
+            Here are some of the trades we help. Don't see yours? Message us and we'll tell you honestly if we can help.
+          </p>
+        </div>
+
+        <div class="trades-grid">
+
+          
+          <div class="trade-card">
+            <h3 class="trade-card-name">Clothing and ethnic wear</h3>
+            <p class="trade-card-examples">kurtas, sarees, t-shirts</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Home and kitchen</h3>
+            <p class="trade-card-examples">utensils, storage, decor</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Pottery and ceramics</h3>
+            <p class="trade-card-examples">cups, plates, planters</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Handicrafts and art</h3>
+            <p class="trade-card-examples">brass, wood, bamboo, block print</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Furniture and woodwork</h3>
+            <p class="trade-card-examples">solid wood, cane, carved furniture</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Food and snacks</h3>
+            <p class="trade-card-examples">pickles, sweets, masalas, namkeen</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Tea, coffee and farm produce</h3>
+            <p class="trade-card-examples">honey, millets, dry fruits</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Leather bags and footwear</h3>
+            <p class="trade-card-examples">shoes, wallets, belts, travel bags</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Jewellery and accessories</h3>
+            <p class="trade-card-examples">silver, imitation, beads, fashion jewellery</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Beauty and personal care</h3>
+            <p class="trade-card-examples">soaps, oils, skincare</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Toys and games</h3>
+            <p class="trade-card-examples">wooden toys, board games, educational sets</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Stationery and gifts</h3>
+            <p class="trade-card-examples">journals, handmade paper, corporate gifts</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Pet products</h3>
+            <p class="trade-card-examples">treats, grooming essentials, accessories</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Herbal and wellness products</h3>
+            <p class="trade-card-examples">ayurvedic blends, extracts, wellness teas</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Chemicals and cleaning products</h3>
+            <p class="trade-card-examples">safe cleaners, home hygiene, laundry care</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">School and lab supplies</h3>
+            <p class="trade-card-examples">instruments, kits, student materials</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Tools and hardware</h3>
+            <p class="trade-card-examples">hand tools, fittings, builder hardware</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Auto parts and accessories</h3>
+            <p class="trade-card-examples">seat covers, care products, spares</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Lighting and electricals</h3>
+            <p class="trade-card-examples">lamps, artisanal lights, fixtures</p>
+          </div>
+
+          <div class="trade-card">
+            <h3 class="trade-card-name">Packaging and printing</h3>
+            <p class="trade-card-examples">boxes, bags, custom printed labels</p>
+          </div>
+
+          <!-- Card 21: Something else? -->
+          <a href="contact.html" class="trade-card trade-card-other">
+            <h3 class="trade-card-name">Something else?</h3>
+            <span class="trade-card-link-text">Tell us what you make &rarr;</span>
+          </a>
+
+        
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Verify each town against the GI registry before launch -->
+    <!-- ====================================================================
+         SECTION 3: Full Towns Strip Grouped by Trade
+         ==================================================================== -->
+    <section class="section-towns-full screen-section bg-sand" id="towns-strip">
+      <div class="container">
+        
+        <div class="section-header-block text-center">
+          <h2 class="section-headline">Your town is famous. Your name can be too.</h2>
+          <span class="hero-hindi">शहर मशहूर है, अब नाम भी मशहूर हो।</span>
+        </div>
+
+        <div class="towns-trade-groups">
+          
+          <!-- 1. Metal and locks -->
+          <div class="town-trade-group">
+            <h3 class="town-group-title">Metal and locks</h3>
+            <div class="town-group-chips">
+              <span class="town-chip">Moradabad <span class="town-chip-craft">(brass)</span></span>
+              <span class="town-chip">Jamnagar <span class="town-chip-craft">(brass parts)</span></span>
+              <span class="town-chip">Aligarh <span class="town-chip-craft">(locks)</span></span>
+            </div>
+          </div>
+
+          <!-- 2. Textiles and clothing -->
+          <div class="town-trade-group">
+            <h3 class="town-group-title">Textiles and clothing</h3>
+            <div class="town-group-chips">
+              <span class="town-chip">Tiruppur <span class="town-chip-craft">(knitwear)</span></span>
+              <span class="town-chip">Ludhiana <span class="town-chip-craft">(hosiery, woollens)</span></span>
+              <span class="town-chip">Surat <span class="town-chip-craft">(sarees)</span></span>
+              <span class="town-chip">Varanasi <span class="town-chip-craft">(silk)</span></span>
+              <span class="town-chip">Kanchipuram <span class="town-chip-craft">(silk)</span></span>
+              <span class="town-chip">Lucknow <span class="town-chip-craft">(chikankari)</span></span>
+              <span class="town-chip">Panipat <span class="town-chip-craft">(home textiles)</span></span>
+              <span class="town-chip">Karur <span class="town-chip-craft">(home textiles)</span></span>
+              <span class="town-chip">Pochampally <span class="town-chip-craft">(ikat)</span></span>
+              <span class="town-chip">Bhagalpur <span class="town-chip-craft">(tussar silk)</span></span>
+              <span class="town-chip">Srinagar <span class="town-chip-craft">(pashmina)</span></span>
+              <span class="town-chip">Jaipur <span class="town-chip-craft">(block print)</span></span>
+            </div>
+          </div>
+
+          <!-- 3. Pottery and glass -->
+          <div class="town-trade-group">
+            <h3 class="town-group-title">Pottery and glass</h3>
+            <div class="town-group-chips">
+              <span class="town-chip">Khurja <span class="town-chip-craft">(pottery)</span></span>
+              <span class="town-chip">Firozabad <span class="town-chip-craft">(glass bangles)</span></span>
+              <span class="town-chip">Jaipur <span class="town-chip-craft">(blue pottery)</span></span>
+              <span class="town-chip">Morbi <span class="town-chip-craft">(ceramic tiles)</span></span>
+            </div>
+          </div>
+
+          <!-- 4. Leather and footwear -->
+          <div class="town-trade-group">
+            <h3 class="town-group-title">Leather and footwear</h3>
+            <div class="town-group-chips">
+              <span class="town-chip">Kanpur <span class="town-chip-craft">(leather)</span></span>
+              <span class="town-chip">Agra <span class="town-chip-craft">(shoes)</span></span>
+              <span class="town-chip">Kolhapur <span class="town-chip-craft">(chappals)</span></span>
+              <span class="town-chip">Ambur <span class="town-chip-craft">(leather)</span></span>
+            </div>
+          </div>
+
+          <!-- 5. Wood, toys and decor -->
+          <div class="town-trade-group">
+            <h3 class="town-group-title">Wood, toys and decor</h3>
+            <div class="town-group-chips">
+              <span class="town-chip">Saharanpur <span class="town-chip-craft">(wood carving)</span></span>
+              <span class="town-chip">Jodhpur <span class="town-chip-craft">(furniture)</span></span>
+              <span class="town-chip">Channapatna <span class="town-chip-craft">(toys)</span></span>
+              <span class="town-chip">Kondapalli <span class="town-chip-craft">(toys)</span></span>
+              <span class="town-chip">Mysuru <span class="town-chip-craft">(sandalwood, incense)</span></span>
+            </div>
+          </div>
+
+          <!-- 6. Carpets -->
+          <div class="town-trade-group">
+            <h3 class="town-group-title">Carpets</h3>
+            <div class="town-group-chips">
+              <span class="town-chip">Bhadohi</span>
+              <span class="town-chip">Mirzapur</span>
+            </div>
+          </div>
+
+          <!-- 7. Sports, fireworks, engineering -->
+          <div class="town-trade-group">
+            <h3 class="town-group-title">Sports, fireworks, engineering</h3>
+            <div class="town-group-chips">
+              <span class="town-chip">Jalandhar and Meerut <span class="town-chip-craft">(sports goods)</span></span>
+              <span class="town-chip">Sivakasi <span class="town-chip-craft">(fireworks, printing)</span></span>
+              <span class="town-chip">Rajkot <span class="town-chip-craft">(engineering, imitation jewellery)</span></span>
+            </div>
+          </div>
+
+          <!-- 8. Jewellery -->
+          <div class="town-trade-group">
+            <h3 class="town-group-title">Jewellery</h3>
+            <div class="town-group-chips">
+              <span class="town-chip">Surat <span class="town-chip-craft">(diamonds)</span></span>
+              <span class="town-chip">Hyderabad <span class="town-chip-craft">(pearls)</span></span>
+              <span class="town-chip">Jaipur <span class="town-chip-craft">(gems)</span></span>
+            </div>
+          </div>
+
+          <!-- 9. Food and tea -->
+          <div class="town-trade-group">
+            <h3 class="town-group-title">Food and tea</h3>
+            <div class="town-group-chips">
+              <span class="town-chip">Bikaner <span class="town-chip-craft">(bhujia)</span></span>
+              <span class="town-chip">Agra <span class="town-chip-craft">(petha)</span></span>
+              <span class="town-chip">Mathura <span class="town-chip-craft">(peda)</span></span>
+              <span class="town-chip">Ratlam <span class="town-chip-craft">(sev)</span></span>
+              <span class="town-chip">Tirunelveli <span class="town-chip-craft">(halwa)</span></span>
+              <span class="town-chip">Darjeeling and Assam <span class="town-chip-craft">(tea)</span></span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Closing line -->
+        <p class="towns-closing-line">
+          Is your town here? <a href="https://wa.me/919773694795?text=Hi%20eRevCom" target="_blank" rel="noopener noreferrer" class="towns-wa-link">Message us &nearr;</a>
+        </p>
+
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 4: Black Invitation Band (same as Home Section 8)
+         ==================================================================== -->
+    <section class="section-invitation-band screen-section" id="invitation">
+      <div class="container">
+        
+        <div class="invitation-band-content">
+          <div class="invitation-text-wrap">
+            <h2 class="invitation-headline">Want to see how we've built businesses like yours?</h2>
+            <p class="invitation-desc">
+              Tell us what you make. On a free call, we'll show you real examples from your kind of business.
+            </p>
+          </div>
+          
+          <div class="invitation-action">
+            <a href="https://wa.me/919773694795?text=Hi%20eRevCom" 
+               class="btn btn-primary" 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               aria-label="WhatsApp us">
+              <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4-.1-.5s-.7-1.7-.9-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.4 5L2 22l5.2-1.4c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.9-1.4-1.4-3-1.4-4.7 0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.7-8.5 8.7z"/>
+              </svg>
+              <span>WhatsApp us</span>
+              <span>&nearr;</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" id="site-footer">
+    <div class="container footer-container">
+
+      <div class="footer-top-grid">
+        <!-- 1. Brand Column -->
+        <div class="footer-col-brand">
+          <a href="index.html" class="footer-logo-link" aria-label="eRevCom Homepage">
+            <!-- DRAFT: Request design team for a proper wordmark-only SVG logo -->
+            <img src="assets/logo-yellow.png?v=2" alt="eRevCom" class="footer-logo-img">
+          </a>
+          <p class="footer-brand-motto">
+            नाम आपका, ग्राहक आपके।
+          </p>
+          <p class="footer-brand-sub">
+            Make it. Name it. Own it.
+          </p>
+        </div>
+
+        <!-- 2. Navigation Column -->
+        <div class="footer-col-nav">
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-links-list">
+            <li><a href="our-services.html">Our Services</a></li>
+            <li><a href="our-work.html" class="is-active" aria-current="page">Our Work</a></li>
+            <li><a href="how-we-work.html">How We Work</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- 3. Direct Action Column -->
+        <div class="footer-col-cta">
+          <h4 class="footer-heading">Direct Contact</h4>
+          <p class="footer-cta-desc">
+            Talk directly to our founding team on WhatsApp about your craft and products.
+          </p>
+          <a href="https://wa.me/919773694795?text=Hi%20eRevCom"
+             class="btn-footer-whatsapp"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="WhatsApp us">
+            <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4-.1-.5s-.7-1.7-.9-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.4 5L2 22l5.2-1.4c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.9-1.4-1.4-3-1.4-4.7 0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.7-8.5 8.7z"/>
+            </svg>
+            <span>WhatsApp us</span>
+            <span>&nearr;</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom-bar">
+        <div class="footer-legal-group">
+          <!-- DRAFT: company name not in brief, confirm legal name with Imran -->
+          <p class="footer-copy-text">&copy; 2026 eRevCom Technologies. Built for India's makers, manufacturers and craftspeople.</p>
+          <nav class="footer-legal-links" aria-label="Legal">
+            <a href="privacy-policy.html" class="footer-legal-link">Privacy Policy</a>
+            <a href="terms.html" class="footer-legal-link">Terms &amp; Conditions</a>
+          </nav>
+        </div>
+        <!-- DRAFT: positioning copy not in brief, confirm with Imran -->
+        <p class="footer-note-text">No middlemen. You own your brand, your store, and your customer relationships.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

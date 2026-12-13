@@ -1,0 +1,506 @@
+/* ==========================================================================
+   Navigation Bar & Mobile Drawer Styling
+   Desktop: Content-aligned Flex Bar — Logo Left (36px), Spread Links (17px), Yellow WhatsApp Right (48px)
+   Mobile (<1200px): 72px height, Logo Left (30px) + Hamburger Right (44px) -> Full-width Black Panel
+   ========================================================================== */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  background-color: var(--black);
+  border-bottom: 1px solid var(--text);
+  z-index: var(--z-nav);
+  transition: background-color var(--transition-fast), border-color var(--transition-fast);
+  box-shadow: none;
+}
+
+.site-header.scrolled {
+  background-color: var(--black);
+  border-bottom: 1px solid var(--text);
+  box-shadow: none;
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  height: 100%;
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--container-padding-mobile);
+  box-sizing: border-box;
+}
+
+@media (min-width: 769px) {
+  .nav-container {
+    padding: 0 var(--container-padding-desktop);
+  }
+}
+
+@media (min-width: 1200px) {
+  .nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0;
+    padding: 0 var(--container-padding-desktop);
+  }
+}
+
+/* 1. Left: Brand Logo */
+.nav-brand {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.nav-logo-link {
+  display: inline-flex;
+  align-items: center;
+  transition: opacity var(--transition-fast);
+}
+
+.nav-logo-link:hover {
+  opacity: 0.88;
+}
+
+.nav-logo-img {
+  height: 36px;
+  width: auto;
+  max-width: none;
+  display: block;
+}
+
+@media (max-width: 1199px) {
+  .site-header {
+    height: 72px;
+  }
+
+  .nav-logo-img {
+    height: 30px;
+    width: auto;
+    max-width: none;
+  }
+}
+
+/* 2. Center: Connected Navigation Links */
+.nav-desktop-menu {
+  display: none;
+  min-width: 0;
+}
+
+@media (min-width: 1200px) {
+  .nav-desktop-menu {
+    display: flex;
+    align-items: center;
+    flex: 1 1 auto;
+    margin-left: 52px;
+    margin-right: 38px;
+  }
+}
+
+.nav-link-list {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.nav-link {
+  font-family: var(--font-heading);
+  font-size: 17px;
+  font-weight: 500;
+  color: var(--on-dark);
+  padding: var(--space-8) 0;
+  position: relative;
+  letter-spacing: -0.01em;
+  text-decoration: underline 2px solid transparent;
+  text-underline-offset: 6px;
+  white-space: nowrap;
+  transition: color var(--transition-fast), text-decoration-color var(--transition-fast);
+}
+
+.nav-link::after {
+  display: none;
+}
+
+.nav-link:hover {
+  color: var(--color-brand-yellow);
+  text-decoration-color: var(--color-brand-yellow);
+}
+
+.nav-link.is-active {
+  color: var(--color-brand-yellow);
+  text-decoration-color: var(--color-brand-yellow);
+  font-weight: 500;
+}
+
+/* 3. Right: Yellow WhatsApp CTA Button (48px tall, 999px radius) */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.site-header .btn-whatsapp-nav {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-8);
+  height: 48px;
+  min-height: 48px;
+  padding: 0 22px;
+  border-radius: var(--radius-button);
+  background-color: var(--color-brand-yellow);
+  color: var(--color-brand-black);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1;
+  text-decoration: none;
+  border: none;
+  box-shadow: none;
+  transition: background-color var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+
+@media (max-width: 1199px) {
+  .site-header .btn-whatsapp-nav {
+    display: none;
+  }
+}
+
+.site-header .btn-whatsapp-nav:hover {
+  background-color: var(--color-brand-yellow-hover);
+  transform: translateY(-1px);
+  box-shadow: none;
+  color: var(--color-brand-black);
+}
+
+.site-header .btn-whatsapp-nav:active {
+  transform: translateY(0);
+}
+
+.site-header .btn-whatsapp-nav .icon-wa {
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  min-height: 20px;
+  flex-shrink: 0;
+  fill: currentColor;
+}
+
+.btn-whatsapp-nav .arrow-icon {
+  font-size: 1.15rem;
+  line-height: 1;
+  transition: transform var(--transition-fast);
+}
+
+.btn-whatsapp-nav:hover .arrow-icon {
+  transform: translate(2px, -2px);
+}
+
+/* Mobile Hamburger Toggle Button */
+.nav-toggle-btn {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 44px;
+  height: 44px;
+  padding: 13px 10px;
+  background: transparent;
+  color: var(--on-dark);
+  border: 1px solid var(--text-2);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  z-index: var(--z-drawer);
+  box-sizing: border-box;
+}
+
+@media (min-width: 1200px) {
+  .nav-toggle-btn {
+    display: none;
+  }
+}
+
+.hamburger-line {
+  width: 100%;
+  height: 2px;
+  background-color: var(--on-dark);
+  border-radius: 2px;
+  transition: transform var(--transition-normal), opacity var(--transition-fast), background-color var(--transition-fast);
+}
+
+/* Morph Hamburger to Close 'X' when active */
+.nav-toggle-btn[aria-expanded="true"] .line-1 {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.nav-toggle-btn[aria-expanded="true"] .line-2 {
+  opacity: 0;
+}
+
+.nav-toggle-btn[aria-expanded="true"] .line-3 {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* Mobile Backdrop Overlay */
+.mobile-nav-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(15, 14, 12, 0.72);
+  backdrop-filter: blur(4px);
+  z-index: var(--z-backdrop);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity var(--transition-normal), visibility var(--transition-normal);
+}
+
+.mobile-nav-backdrop.is-active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+/* Mobile Full-Width Black Panel */
+.mobile-nav-drawer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: auto;
+  max-height: 100dvh;
+  transform: translateY(-100%);
+  visibility: hidden;
+  pointer-events: none;
+  display: flex;
+  background-color: var(--black);
+  border-bottom: 1px solid var(--text);
+  box-shadow: none;
+  z-index: var(--z-drawer);
+  flex-direction: column;
+  padding: 20px 24px 32px;
+  transition: transform var(--transition-normal), visibility var(--transition-normal);
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+.mobile-nav-drawer.is-active {
+  transform: translateY(0);
+  visibility: visible;
+  pointer-events: auto;
+}
+
+@media (min-width: 1200px) {
+  .mobile-nav-backdrop,
+  .mobile-nav-drawer {
+    display: none;
+  }
+}
+
+.mobile-drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: var(--space-24);
+  border-bottom: 1px solid var(--text);
+  margin-bottom: var(--space-24);
+}
+
+.mobile-drawer-logo {
+  height: 30px;
+  width: auto;
+  max-width: none;
+  display: block;
+}
+
+.mobile-drawer-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--text-2);
+  font-size: 1.5rem;
+  color: var(--on-dark);
+  background: transparent;
+  cursor: pointer;
+  transition: color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.mobile-drawer-close:hover {
+  color: var(--color-brand-yellow);
+  border-color: var(--color-brand-yellow);
+}
+
+.mobile-nav-links {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  margin-bottom: var(--space-32);
+}
+
+.mobile-nav-link {
+  font-family: var(--font-heading);
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: var(--on-dark);
+  height: 56px;
+  min-height: 56px;
+  padding: 0 var(--space-8);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--text);
+  text-decoration: none;
+  box-sizing: border-box;
+  transition: color var(--transition-fast);
+}
+
+.mobile-nav-link:hover,
+.mobile-nav-link:active {
+  color: var(--color-brand-yellow);
+}
+
+.mobile-nav-link.is-active {
+  color: var(--color-brand-yellow);
+  font-weight: 600;
+}
+
+.mobile-nav-link.is-active .nav-arrow {
+  color: var(--color-brand-yellow);
+  transform: translateX(4px);
+}
+
+.mobile-nav-link .nav-arrow {
+  font-size: 1.1rem;
+  color: var(--on-dark-2);
+  transition: color var(--transition-fast), transform var(--transition-fast);
+}
+
+.mobile-drawer-cta {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+  padding-top: var(--space-24);
+}
+
+.btn-whatsapp-mobile-drawer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-8);
+  height: var(--btn-height);
+  background-color: var(--color-brand-yellow);
+  color: var(--color-brand-black);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.15rem;
+  padding: 0 var(--btn-padding-mobile);
+  border-radius: var(--radius-button);
+  box-shadow: var(--shadow-sm);
+  text-decoration: none;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+/* ==========================================================================
+   Sticky WhatsApp Button on Mobile
+   Brief: "WhatsApp button always visible on mobile" (56px tall, 999px radius)
+   ========================================================================== */
+
+.sticky-whatsapp-mobile,
+.btn-sticky-mobile-whatsapp {
+  position: fixed;
+  bottom: var(--space-24);
+  right: var(--space-24);
+  z-index: var(--z-sticky-action);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-8);
+  height: var(--btn-height);
+  background-color: var(--color-brand-yellow);
+  color: var(--color-brand-black);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 0 var(--btn-padding-mobile);
+  border-radius: var(--radius-button);
+  box-shadow: var(--shadow-sticky);
+  border: 1.5px solid var(--black);
+  text-decoration: none;
+  transition: transform var(--transition-fast), background-color var(--transition-fast);
+  box-sizing: border-box;
+}
+
+@media (min-width: 1200px) {
+
+  .sticky-whatsapp-mobile,
+  .btn-sticky-mobile-whatsapp {
+    display: none !important;
+    /* Desktop uses nav CTA instead */
+  }
+}
+
+/* On homepage mobile, sticky WhatsApp button is hidden while the hero button/hero is on screen */
+@media (max-width: 1199px) {
+  .page-home .btn-sticky-mobile-whatsapp,
+  .page-home .sticky-whatsapp-mobile {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(16px);
+    transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
+  }
+
+  .page-home .btn-sticky-mobile-whatsapp.is-visible,
+  .page-home .sticky-whatsapp-mobile.is-visible {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+}
+
+.sticky-whatsapp-mobile:hover,
+.sticky-whatsapp-mobile:active,
+.btn-sticky-mobile-whatsapp:hover,
+.btn-sticky-mobile-whatsapp:active {
+  background-color: var(--color-brand-yellow-hover);
+  transform: scale(1.03);
+}
+
+.sticky-whatsapp-mobile .icon-wa,
+.btn-sticky-mobile-whatsapp .icon-wa {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  fill: currentColor;
+}

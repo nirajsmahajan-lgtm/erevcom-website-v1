@@ -1,0 +1,464 @@
+/* ==========================================================================
+   Our Services Page Stylesheet (our-services.html)
+   Uses only canonical palette variables from styles.css / variables.css
+   ========================================================================== */
+
+html:has(body.page-services),
+body.page-services {
+  overflow-x: clip;
+}
+
+/* 1. Hero Override (About 60vh, 16px eyebrow-to-title spacing) */
+.services-hero {
+  min-height: clamp(480px, 60vh, 660px);
+}
+
+.services-hero .hero-eyebrow {
+  margin-bottom: var(--space-16);
+}
+
+.services-hero .hero-title {
+  font-size: clamp(2.25rem, 4.2vw, 3.5rem);
+  text-wrap: balance;
+  margin-bottom: var(--space-24);
+}
+
+.services-hero .hero-desc {
+  margin-bottom: 40px;
+}
+
+.services-hero .hero-media-asset {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+}
+
+/* 2. Standard Section Rhythm (96px desktop / 64px mobile) */
+.services-section {
+  padding: var(--section-padding-desktop) 0;
+  position: relative;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  .services-section {
+    padding: var(--section-padding-mobile) 0;
+  }
+}
+
+.services-section--bg {
+  background-color: var(--bg);
+}
+
+.services-section--band {
+  background-color: var(--band);
+}
+
+.services-intro-header {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto var(--space-48);
+}
+
+.services-intro-header .section-headline {
+  margin-bottom: var(--space-16);
+}
+
+.services-intro-sub {
+  font-size: var(--font-body-size);
+  line-height: var(--line-height-body);
+  color: var(--text-2);
+  margin: 0 auto;
+}
+
+/* 3. Horizontal Journey Strip (Desktop) -> Vertical List (Mobile) */
+.services-journey {
+  position: relative;
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.services-journey-line-desktop {
+  position: absolute;
+  top: 22px;
+  left: calc(16.666% + 28px);
+  width: calc(66.666% - 56px);
+  height: 12px;
+  color: var(--black);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.services-journey-line-mobile {
+  display: none;
+}
+
+.services-journey-list {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-24);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.services-journey-item {
+  display: flex;
+  justify-content: center;
+}
+
+.services-journey-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-16);
+  text-decoration: none;
+  color: var(--black);
+  padding: var(--space-8);
+  border-radius: var(--radius-sm);
+  transition: transform var(--transition-fast);
+}
+
+.services-journey-link:hover {
+  transform: translateY(-2px);
+}
+
+.services-journey-link:focus-visible {
+  outline: 2px solid var(--black);
+  outline-offset: 4px;
+}
+
+.services-journey-node {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: var(--yellow);
+  color: var(--black);
+  border: 2px solid var(--black);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.35rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.services-journey-label {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 1.125rem;
+  line-height: 1.3;
+  color: var(--black);
+}
+
+@media (max-width: 768px) {
+  .services-journey {
+    max-width: 360px;
+  }
+
+  .services-journey-line-desktop {
+    display: none;
+  }
+
+  .services-journey-line-mobile {
+    display: block;
+    position: absolute;
+    left: 30px;
+    top: 36px;
+    width: 12px;
+    height: calc(100% - 72px);
+    color: var(--black);
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .services-journey-list {
+    grid-template-columns: 1fr;
+    gap: var(--space-24);
+  }
+
+  .services-journey-item {
+    justify-content: flex-start;
+  }
+
+  .services-journey-link {
+    flex-direction: row;
+    text-align: left;
+    align-items: center;
+    gap: var(--space-16);
+    padding: var(--space-8) var(--space-8) var(--space-8) 0;
+    width: 100%;
+  }
+}
+
+#stage-map {
+  padding-bottom: var(--space-64);
+}
+
+/* 4. Stage Sections (Header row + alternating 5fr/7fr Photo and 2x2 Cards row) */
+.services-stage-section {
+  scroll-margin-top: 96px;
+}
+
+.services-stage-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: var(--space-48);
+}
+
+.services-stage-num-badge {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background-color: var(--yellow);
+  color: var(--black);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.75rem;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.services-stage-headings {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.services-stage-kicker {
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-2);
+  line-height: 1.2;
+}
+
+.services-stage-title {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: clamp(2rem, 3.2vw, 2.75rem);
+  line-height: 1.15;
+  color: var(--black);
+  margin: 0;
+}
+
+.services-stage-grid {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: var(--space-32);
+  align-items: stretch;
+  min-height: 440px;
+}
+
+.services-stage-grid--reverse {
+  grid-template-columns: 7fr 5fr;
+}
+
+.services-stage-grid--reverse .services-stage-media {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.services-stage-grid--reverse .services-cards-grid {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.services-stage-media {
+  width: 100%;
+  height: 100%;
+  min-height: 440px;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background-color: var(--band);
+  box-sizing: border-box;
+}
+
+.services-stage-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+}
+
+.services-stage-photo--stage2 {
+  object-position: 45% center;
+}
+
+/* 5. Static Service Cards (2x2 Grid, Equal Row Height, Aligned Rows) */
+.services-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-24);
+  align-items: stretch;
+  min-height: 440px;
+  margin: 0;
+}
+
+.service-card {
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span 3;
+  row-gap: 12px;
+  background-color: var(--card);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--yellow);
+  border-radius: var(--radius-card);
+  padding: var(--space-32);
+  box-sizing: border-box;
+}
+
+.service-card-product {
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-2);
+  line-height: 1.3;
+  margin: 0;
+}
+
+.service-card-title {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 1.35rem;
+  line-height: 1.25;
+  color: var(--black);
+  margin: 0;
+}
+
+.service-card-desc {
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 1.65;
+  color: var(--text-2);
+  margin: 0;
+  max-width: none;
+}
+
+@media (max-width: 899px) {
+  .services-stage-header {
+    gap: 16px;
+    margin-bottom: var(--space-32);
+  }
+
+  .services-stage-grid,
+  .services-stage-grid--reverse {
+    grid-template-columns: 1fr;
+    gap: var(--space-32);
+    min-height: 0;
+  }
+
+  .services-stage-grid--reverse .services-stage-media,
+  .services-stage-grid--reverse .services-cards-grid {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .services-stage-media {
+    aspect-ratio: 4 / 3;
+    height: auto;
+    min-height: 0;
+  }
+
+  .services-cards-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-16);
+    min-height: 0;
+  }
+
+  .service-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    grid-row: auto;
+    grid-template-rows: none;
+  }
+}
+
+/* 6. Black Closing CTA Band */
+.services-cta-band {
+  position: relative;
+  width: 100%;
+  margin: 0;
+  padding: var(--section-padding-desktop) 0;
+  display: flex;
+  align-items: center;
+  background-color: var(--black);
+  box-sizing: border-box;
+}
+
+.services-cta-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-48);
+  width: 100%;
+}
+
+.services-cta-content {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.services-cta-headline {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: clamp(2rem, 3.6vw, 3rem);
+  line-height: 1.15;
+  color: var(--on-dark);
+  max-width: 720px;
+  text-wrap: balance;
+  margin: 0 0 var(--space-16) 0;
+}
+
+.services-cta-desc {
+  font-family: var(--font-body);
+  font-size: clamp(18px, 1.4vw, 20px);
+  line-height: var(--line-height-body);
+  color: var(--on-dark-2);
+  max-width: 560px;
+  margin: 0;
+}
+
+.services-cta-action {
+  flex-shrink: 0;
+}
+
+.services-cta-btn {
+  height: 56px;
+  min-height: 56px;
+}
+
+@media (max-width: 767px) {
+  .services-cta-band {
+    padding: var(--section-padding-mobile) 0;
+  }
+
+  .services-cta-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-32);
+  }
+
+  .services-cta-action,
+  .services-cta-btn {
+    width: 100%;
+  }
+}

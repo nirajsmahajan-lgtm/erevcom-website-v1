@@ -1,0 +1,613 @@
+/* ==========================================================================
+   Booking Pop-up Component Styling (Calendar & Time Slot Modal)
+   Design System:
+   - Primary: var(--yellow) #FFD400
+   - Dark: var(--black) #0F0E0C
+   - Surface Light: var(--bg) #FAF7F0
+   - Surface Band: var(--band) #F1ECE1
+   - Card: var(--card) #FFFFFF
+   - Border / Line: var(--line) #D9D2C3
+   - Text Primary: var(--text) #141311
+   - Text Secondary: var(--text-2) #4D4940
+   ========================================================================== */
+
+/* Hero subtext below actions */
+.hero-call-subtext {
+  font-family: var(--font-body);
+  font-size: clamp(0.9rem, 1.2vw, 1rem);
+  color: var(--on-dark);
+  opacity: 0.9;
+  margin: 16px auto 0 auto;
+  text-align: center;
+  text-shadow: 0 1px 3px rgba(15, 14, 12, 0.6);
+}
+
+/* --------------------------------------------------------------------------
+   Modal Backdrop & Container
+   -------------------------------------------------------------------------- */
+.booking-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 14, 12, 0.72);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  box-sizing: border-box;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.booking-modal-backdrop.is-active {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Modal Dialog Box */
+.booking-modal-dialog {
+  background-color: var(--card);
+  border-radius: var(--radius-card);
+  border: 1px solid var(--line);
+  box-shadow: 0 20px 48px rgba(15, 14, 12, 0.25);
+  width: 100%;
+  max-width: 860px;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transform: translateY(16px) scale(0.98);
+  transition: transform 0.25s ease;
+  position: relative;
+}
+
+.booking-modal-backdrop.is-active .booking-modal-dialog {
+  transform: translateY(0) scale(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .booking-modal-backdrop,
+  .booking-modal-dialog {
+    transition: none !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Modal Header & Step Indicator
+   -------------------------------------------------------------------------- */
+.booking-modal-header {
+  padding: 24px 28px 18px;
+  background-color: var(--bg);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+}
+
+.booking-step-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-heading);
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-2);
+}
+
+.booking-step-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--yellow);
+  border: 1px solid var(--black);
+}
+
+.booking-close-btn {
+  background: transparent;
+  border: none;
+  font-size: 28px;
+  line-height: 1;
+  color: var(--black);
+  cursor: pointer;
+  padding: 8px;
+  min-width: 44px;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background-color 0.15s ease;
+}
+
+.booking-close-btn:hover,
+.booking-close-btn:focus-visible {
+  background-color: var(--band);
+  outline: none;
+}
+
+/* --------------------------------------------------------------------------
+   Modal Body & Step Views
+   -------------------------------------------------------------------------- */
+.booking-modal-body {
+  padding: 28px;
+  overflow-y: auto;
+  flex-grow: 1;
+  box-sizing: border-box;
+}
+
+.booking-step-view {
+  display: none;
+}
+
+.booking-step-view.is-visible {
+  display: block;
+}
+
+.booking-view-title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.35rem, 2.2vw, 1.7rem);
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--black);
+  margin: 0 0 6px 0;
+}
+
+.booking-view-subtitle {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--text-2);
+  margin: 0 0 24px 0;
+}
+
+/* --------------------------------------------------------------------------
+   Step 1: Two-Column Calendar & Time Slots
+   -------------------------------------------------------------------------- */
+.booking-step1-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+/* Calendar Card */
+.booking-calendar-box {
+  background-color: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  padding: 20px;
+}
+
+.calendar-month-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.calendar-month-label {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--black);
+}
+
+.calendar-nav-btn {
+  background-color: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--black);
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.calendar-nav-btn:hover:not(:disabled) {
+  background-color: var(--yellow);
+  border-color: var(--black);
+}
+
+.calendar-nav-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+/* Calendar Day Headers & Grid */
+.calendar-days-header {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+  text-align: center;
+  font-family: var(--font-heading);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-2);
+  margin-bottom: 8px;
+}
+
+.calendar-days-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+}
+
+.calendar-day-cell {
+  aspect-ratio: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-family: var(--font-heading);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--black);
+  cursor: pointer;
+  position: relative;
+  transition: all 0.15s ease;
+  min-height: 40px;
+}
+
+.calendar-day-cell:hover:not(:disabled) {
+  background-color: color-mix(in srgb, var(--yellow) 25%, transparent);
+  border-color: var(--black);
+}
+
+.calendar-day-cell.is-selected {
+  background-color: var(--yellow) !important;
+  color: var(--black) !important;
+  border-color: var(--black) !important;
+  font-weight: 800;
+}
+
+.calendar-day-cell:disabled {
+  background-color: transparent;
+  color: #B5AFA2;
+  border-color: transparent;
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.calendar-day-cell.is-today::after {
+  content: '';
+  position: absolute;
+  bottom: 4px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: var(--black);
+}
+
+/* Time Slots Column */
+.booking-slots-box {
+  background-color: var(--card);
+  display: flex;
+  flex-direction: column;
+}
+
+.booking-slots-header {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--black);
+  margin-bottom: 14px;
+}
+
+.booking-slots-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  max-height: 330px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.booking-slot-btn {
+  background-color: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 12px 10px;
+  font-family: var(--font-heading);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--black);
+  cursor: pointer;
+  text-align: center;
+  min-height: 44px;
+  transition: all 0.15s ease;
+}
+
+.booking-slot-btn:hover {
+  border-color: var(--black);
+  background-color: color-mix(in srgb, var(--yellow) 20%, transparent);
+}
+
+.booking-slot-btn.is-selected {
+  background-color: var(--yellow) !important;
+  border-color: var(--black) !important;
+  font-weight: 800;
+}
+
+.booking-empty-slots {
+  padding: 32px 16px;
+  text-align: center;
+  color: var(--text-2);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  background-color: var(--bg);
+  border-radius: var(--radius-card);
+  border: 1px dashed var(--line);
+}
+
+/* --------------------------------------------------------------------------
+   Step 2: Details Form
+   -------------------------------------------------------------------------- */
+.booking-summary-strip {
+  background-color: var(--band);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.booking-summary-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.booking-summary-label {
+  font-family: var(--font-heading);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-2);
+}
+
+.booking-summary-time {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--black);
+}
+
+.booking-change-link {
+  background: none;
+  border: none;
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--black);
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 8px 12px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.booking-field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.booking-field-label {
+  font-family: var(--font-heading);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--black);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.booking-field-input {
+  background-color: var(--bg);
+  border: 1.5px solid var(--line);
+  border-radius: 8px;
+  padding: 14px 16px;
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--text);
+  min-height: 48px;
+  box-sizing: border-box;
+  transition: border-color 0.15s ease;
+}
+
+.booking-field-input:focus {
+  outline: none;
+  border-color: var(--black);
+  background-color: var(--card);
+}
+
+.booking-field-input.has-error {
+  border-color: #D9381E;
+  background-color: color-mix(in srgb, #D9381E 6%, transparent);
+}
+
+.booking-error-text {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: #D9381E;
+  margin: 2px 0 0 0;
+  display: none;
+}
+
+.booking-error-text.is-visible {
+  display: block;
+}
+
+/* --------------------------------------------------------------------------
+   Step 3: Confirmation
+   -------------------------------------------------------------------------- */
+.booking-confirm-view {
+  text-align: center;
+  padding: 24px 16px;
+}
+
+.booking-confirm-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background-color: var(--yellow);
+  color: var(--black);
+  border: 2px solid var(--black);
+  font-size: 32px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px auto;
+}
+
+.booking-confirm-title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--black);
+  margin: 0 0 12px 0;
+}
+
+.booking-confirm-subline {
+  font-family: var(--font-body);
+  font-size: 1.15rem;
+  line-height: 1.55;
+  color: var(--text-2);
+  max-width: 520px;
+  margin: 0 auto 32px auto;
+}
+
+/* --------------------------------------------------------------------------
+   Modal Footer Actions
+   -------------------------------------------------------------------------- */
+.booking-modal-footer {
+  padding: 18px 28px;
+  background-color: var(--bg);
+  border-top: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 16px;
+  flex-shrink: 0;
+}
+
+.booking-btn-primary {
+  background-color: var(--yellow);
+  color: var(--black);
+  border: 1px solid var(--black);
+  border-radius: var(--radius-button);
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 12px 28px;
+  cursor: pointer;
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.booking-btn-primary:hover:not(:disabled) {
+  transform: translateY(-2px);
+}
+
+.booking-btn-primary:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.booking-btn-secondary {
+  background-color: transparent;
+  color: var(--black);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-button);
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 12px 24px;
+  cursor: pointer;
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease;
+}
+
+.booking-btn-secondary:hover {
+  background-color: var(--band);
+}
+
+/* --------------------------------------------------------------------------
+   Mobile Full-Screen Sheet (375px / under 768px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 768px) {
+  .booking-modal-backdrop {
+    padding: 0;
+    align-items: flex-end;
+  }
+
+  .booking-modal-dialog {
+    max-width: 100%;
+    height: 100%;
+    max-height: 100vh;
+    border-radius: 0;
+    border: none;
+  }
+
+  .booking-modal-header {
+    padding: 16px 20px;
+  }
+
+  .booking-modal-body {
+    padding: 20px;
+  }
+
+  .booking-step1-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .booking-slots-list {
+    max-height: 240px;
+  }
+
+  .booking-modal-footer {
+    padding: 16px 20px;
+    flex-direction: column-reverse;
+    gap: 12px;
+  }
+
+  .booking-btn-primary,
+  .booking-btn-secondary {
+    width: 100%;
+    justify-content: center;
+  }
+}

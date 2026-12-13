@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frequently Asked Questions — Answers for Indian Makers | eRevCom</title>
+  <meta name="description" content="Clear, honest answers about building your brand, selling directly to your customers, and working with eRevCom.">
+  
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg?v=2">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/logo/favicon-32.png?v=2">
+  <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png?v=2">
+
+  <!-- Schema.org FAQPage JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What does eRevCom do?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We help Indian makers, manufacturers and small businesses sell directly to customers, with their own brand, their own website, and customers who buy from them again and again."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Who is eRevCom for?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Anyone who makes or sells something in India: factories, workshops, craft and family businesses, and shop owners who want to sell online."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What do I need to start?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Your products, and a WhatsApp chat with us. We'll tell you the next step."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I have to stop selling to my traders?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Your trader orders carry on. We add your own direct channel next to them."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will I lose my sales on online marketplaces?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. We use marketplaces too, as one channel. Just not the only one."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why shouldn't I sell only on online marketplaces?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "They keep your customer, you pay every time, and they make the rules. Marketplaces are good for getting seen, but don't keep your whole business there."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will I own my brand, website and customer list?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. You stay the owner of all three."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can customers pay cash on delivery and return products?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Your online shop supports cash on delivery, easy returns and quick support."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need to know computers or social media?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. We handle the website, the marketing and the customer care. You keep making."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why work with eRevCom?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We've built and run online brands ourselves. We are one team for brand, website, marketing and customer care. And we talk in simple numbers: orders, profit and repeat customers."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which trades do you help?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Almost anything made or sold in India: clothing, home and kitchen, pottery, handicrafts, food, leather, toys, chemicals and more. Don't see yours? Message us and we'll tell you honestly if we can help."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/utilities.css">
+  <link rel="preload" as="image" href="assets/images/hero/hero-faq.webp" fetchpriority="high">
+  <!-- TEMPORARY PLACEHOLDER IMAGES: replace with real photos -->
+
+  <style>
+    /* Specific styles for centered FAQ layout */
+    .faq-main-section {
+      padding: 96px 0;
+      background-color: var(--color-bg-main);
+    }
+    @media (max-width: 768px) {
+      .faq-main-section {
+        padding: 64px 0;
+      }
+    }
+
+    .faq-layout-container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0 24px;
+      box-sizing: border-box;
+    }
+
+    /* Jump pills row */
+    .faq-pills-nav {
+      margin-bottom: 40px;
+    }
+    .faq-pills-row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .faq-jump-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 10px 22px;
+      border-radius: var(--radius-button);
+      background-color: var(--color-card-bg);
+      border: 1px solid var(--color-border-subtle);
+      color: var(--color-brand-black);
+      font-family: var(--font-heading);
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      box-shadow: none;
+    }
+    .faq-jump-pill:hover {
+      background-color: var(--color-brand-yellow);
+      border-color: var(--color-brand-yellow);
+      color: var(--color-brand-black);
+      transform: translateY(-1px);
+    }
+
+    /* Controls bar */
+    .faq-controls-bar {
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 28px;
+    }
+    .faq-toggle-all-btn {
+      background: none;
+      border: 1px solid var(--color-border-subtle);
+      padding: 6px 16px;
+      border-radius: var(--radius-button);
+      font-family: var(--font-heading);
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--color-text-muted);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+      background-color: var(--color-card-bg);
+    }
+    .faq-toggle-all-btn:hover {
+      border-color: var(--color-brand-yellow);
+      color: var(--color-brand-black);
+    }
+
+    /* FAQ Groups */
+    .faq-group {
+      margin-bottom: 56px;
+      scroll-margin-top: 100px;
+    }
+    .faq-group:last-child {
+      margin-bottom: 0;
+    }
+    .faq-group-heading {
+      font-family: var(--font-heading);
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--color-brand-black);
+      margin: 0 0 20px 0;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--color-brand-yellow);
+      display: inline-block;
+    }
+
+    /* Accordion items */
+    .faq-items-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .faq-item {
+      background: var(--color-card-bg);
+      border: 1px solid var(--color-border-subtle);
+      border-radius: var(--radius-card);
+      padding: 20px 24px;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: none;
+    }
+    .faq-item[open] {
+      border-color: var(--line);
+      box-shadow: none;
+    }
+    .faq-summary {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      list-style: none;
+      user-select: none;
+    }
+    .faq-summary::-webkit-details-marker {
+      display: none;
+    }
+    .faq-summary:focus-visible {
+      outline: 2px solid var(--color-brand-yellow);
+      outline-offset: 4px;
+      border-radius: 4px;
+    }
+    .faq-question {
+      font-family: var(--font-heading);
+      font-size: 1.125rem;
+      font-weight: 600;
+      line-height: 1.35;
+      color: var(--color-brand-black);
+      padding-right: 18px;
+    }
+    @media (max-width: 600px) {
+      .faq-question {
+        font-size: 1.05rem;
+      }
+    }
+    .faq-chevron {
+      flex-shrink: 0;
+      width: 28px;
+      height: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: var(--color-sand);
+      color: var(--color-brand-black);
+      transition: transform 0.25s ease, background-color 0.2s ease;
+    }
+    .faq-item[open] .faq-chevron {
+      transform: rotate(180deg);
+      background: var(--color-brand-yellow);
+    }
+    .faq-content {
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--color-border-subtle);
+      font-family: var(--font-body);
+      font-size: 1.0625rem;
+      line-height: 1.65;
+      color: var(--color-text-muted);
+    }
+    .faq-content p {
+      margin: 0;
+    }
+  </style>
+  <!-- TEMPORARY PLACEHOLDER IMAGES: replace with real photos -->
+</head>
+<body>
+
+  <!-- ======================================================================
+       Site Header & Navigation (Shared across all pages)
+       ====================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="nav-container">
+
+      <!-- 1. Left: Brand Logo -->
+      <div class="nav-brand">
+        <a href="index.html" class="nav-logo-link" aria-label="eRevCom Homepage">
+          <!-- DRAFT: Request design team for a proper wordmark-only SVG logo -->
+          <img src="assets/logo-yellow.png?v=2" alt="eRevCom" class="nav-logo-img">
+        </a>
+      </div>
+
+      <!-- 2. Center: Navigation Links -->
+      <nav class="nav-desktop-menu" aria-label="Main Navigation">
+        <ul class="nav-link-list">
+          <li class="nav-item"><a href="our-services.html" class="nav-link">Our Services</a></li>
+          <li class="nav-item"><a href="our-work.html" class="nav-link">Our Work</a></li>
+          <li class="nav-item"><a href="how-we-work.html" class="nav-link">How We Work</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="faq.html" class="nav-link is-active" aria-current="page">FAQ</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <!-- 3. Right: Yellow WhatsApp Button & Mobile Toggle -->
+      <div class="nav-actions">
+        <a href="https://wa.me/919773694795?text=Hi%20eRevCom"
+           class="btn-whatsapp-nav"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="WhatsApp us">
+          <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4-.1-.5s-.7-1.7-.9-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.4 5L2 22l5.2-1.4c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.9-1.4-1.4-3-1.4-4.7 0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.7-8.5 8.7z"/>
+          </svg>
+          <span>WhatsApp us</span>
+          <span class="arrow-icon">&nearr;</span>
+        </a>
+
+        <!-- Hamburger Button for Mobile -->
+        <button class="nav-toggle-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+          <span class="hamburger-line line-1"></span>
+          <span class="hamburger-line line-2"></span>
+          <span class="hamburger-line line-3"></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Mobile Backdrop Overlay -->
+  <div class="mobile-nav-backdrop" id="mobile-nav-backdrop"></div>
+
+  <!-- Mobile Collapsed Navigation Drawer -->
+  <aside class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile Navigation Menu">
+    <div class="mobile-drawer-header">
+      <img src="assets/logo-yellow.png?v=2" alt="eRevCom" class="mobile-drawer-logo">
+      <button class="mobile-drawer-close" aria-label="Close navigation menu">&times;</button>
+    </div>
+
+    <nav class="mobile-nav-links">
+      <a href="our-services.html" class="mobile-nav-link"><span>Our Services</span><span class="nav-arrow">&rarr;</span></a>
+      <a href="our-work.html" class="mobile-nav-link"><span>Our Work</span><span class="nav-arrow">&rarr;</span></a>
+      <a href="how-we-work.html" class="mobile-nav-link"><span>How We Work</span><span class="nav-arrow">&rarr;</span></a>
+      <a href="about.html" class="mobile-nav-link"><span>About</span><span class="nav-arrow">&rarr;</span></a>
+      <a href="faq.html" class="mobile-nav-link is-active" aria-current="page"><span>FAQ</span><span class="nav-arrow">&rarr;</span></a>
+      <a href="contact.html" class="mobile-nav-link"><span>Contact Us</span><span class="nav-arrow">&rarr;</span></a>
+    </nav>
+
+    <div class="mobile-drawer-cta">
+      <a href="https://wa.me/919773694795?text=Hi%20eRevCom"
+         class="btn-whatsapp-mobile-drawer"
+         target="_blank"
+         rel="noopener noreferrer">
+        <svg class="icon-wa" viewBox="0 0 24 24" style="width: 20px; height: 20px; fill: currentColor;" aria-hidden="true">
+          <path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4-.1-.5s-.7-1.7-.9-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.4 5L2 22l5.2-1.4c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.9-1.4-1.4-3-1.4-4.7 0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.7-8.5 8.7z"/>
+        </svg>
+        <span>WhatsApp us</span>
+        <span>&nearr;</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- Sticky WhatsApp Button on Mobile -->
+  <a href="https://wa.me/919773694795?text=Hi%20eRevCom" 
+     class="btn-sticky-mobile-whatsapp" 
+     target="_blank" 
+     rel="noopener noreferrer" 
+     aria-label="WhatsApp us">
+    <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4-.1-.5s-.7-1.7-.9-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.4 5L2 22l5.2-1.4c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.9-1.4-1.4-3-1.4-4.7 0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.7-8.5 8.7z"/>
+    </svg>
+    <span>WhatsApp us</span>
+  </a>
+
+  <main id="main-content">
+
+    <!-- ====================================================================
+         SECTION 1: Page Hero (~50vh) - Dark Overlay Media Background
+         ==================================================================== -->
+    <section class="hero section-hero screen-section" id="hero">
+      
+      <!-- Media Background Layer -->
+      <div class="hero-media" aria-hidden="true">
+        <picture>
+          <source media="(max-width: 768px)" srcset="assets/images/hero/hero-faq-mobile.webp">
+          <img src="assets/images/hero/hero-faq.webp" 
+               alt="A quiet artisan studio desk with cutting chai, notebook, brass pen, and workshop tools" 
+               class="hero-media-asset" 
+               width="1920" 
+               height="1072" 
+               fetchpriority="high">
+        </picture>
+        <div class="hero-overlay"></div>
+      </div>
+
+      <!-- Hero Centred Content Layer -->
+      <div class="container hero-container">
+        <div class="hero-content">
+          
+          <h1 class="hero-title">Questions makers ask us</h1>
+          <span class="hero-hindi">सीधे सवाल, साफ जवाब।</span>
+          
+          <p class="hero-desc">
+            Clear, honest answers about building your brand, selling directly to your customers, and working with eRevCom.
+          </p>
+
+          <div class="hero-actions">
+            <a href="https://wa.me/919773694795?text=Hi%20eRevCom" 
+               class="btn btn-primary" 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               aria-label="WhatsApp us">
+              <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4-.1-.5s-.7-1.7-.9-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.4 5L2 22l5.2-1.4c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.9-1.4-1.4-3-1.4-4.7 0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.7-8.5 8.7z"/>
+              </svg>
+              <span>WhatsApp us</span>
+              <span>&nearr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 2: Main FAQ Section - Centered One Column (max-width 820px)
+         ==================================================================== -->
+    <section class="faq-main-section" id="faq-section">
+      <div class="faq-layout-container">
+
+        <!-- Jump Pills under Hero -->
+        <nav class="faq-pills-nav" aria-label="Jump to FAQ group">
+          <div class="faq-pills-row">
+            <a href="#getting-started" class="faq-jump-pill">Getting started</a>
+            <a href="#selling-directly" class="faq-jump-pill">Selling directly</a>
+            <a href="#working-with-erevcom" class="faq-jump-pill">Working with eRevCom</a>
+          </div>
+        </nav>
+
+        <!-- Controls Bar: Expand all / Collapse all -->
+        <div class="faq-controls-bar">
+          <button type="button" class="faq-toggle-all-btn" id="faq-toggle-all" aria-expanded="false">
+            <span class="toggle-icon">+</span>
+            <span class="toggle-text">Expand all</span>
+          </button>
+        </div>
+
+        <!-- ================================================================
+             GROUP 1: Getting started
+             ================================================================ -->
+        <div class="faq-group" id="getting-started">
+          <h2 class="faq-group-heading">Getting started</h2>
+          
+          <div class="faq-items-list">
+            
+            <!-- Question 1: Open by default -->
+            <details class="faq-item" open>
+              <summary class="faq-summary">
+                <span class="faq-question">What does eRevCom do?</span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </span>
+              </summary>
+              <div class="faq-content">
+                <p>We help Indian makers, manufacturers and small businesses sell directly to customers, with their own brand, their own website, and customers who buy from them again and again.</p>
+              </div>
+            </details>
+
+            <!-- Question 2 -->
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span class="faq-question">Who is eRevCom for?</span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </span>
+              </summary>
+              <div class="faq-content">
+                <p>Anyone who makes or sells something in India: factories, workshops, craft and family businesses, and shop owners who want to sell online.</p>
+              </div>
+            </details>
+
+            <!-- Question 3 -->
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span class="faq-question">What do I need to start?</span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </span>
+              </summary>
+              <div class="faq-content">
+                <p>Your products, and a WhatsApp chat with us. We'll tell you the next step.</p>
+              </div>
+            </details>
+
+          </div>
+        </div>
+
+        <!-- ================================================================
+             GROUP 2: Selling directly
+             ================================================================ -->
+        <div class="faq-group" id="selling-directly">
+          <h2 class="faq-group-heading">Selling directly</h2>
+          
+          <div class="faq-items-list">
+            
+            <!-- Question 4 -->
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span class="faq-question">Do I have to stop selling to my traders?</span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </span>
+              </summary>
+              <div class="faq-content">
+                <p>No. Your trader orders carry on. We add your own direct channel next to them.</p>
+              </div>
+            </details>
+
+            <!-- Question 5 -->
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span class="faq-question">Will I lose my sales on online marketplaces?</span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </span>
+              </summary>
+              <div class="faq-content">
+                <p>No. We use marketplaces too, as one channel. Just not the only one.</p>
+              </div>
+            </details>
+
+            <!-- Question 6 -->
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span class="faq-question">Why shouldn't I sell only on online marketplaces?</span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </span>
+              </summary>
+              <div class="faq-content">
+                <p>They keep your customer, you pay every time, and they make the rules. Marketplaces are good for getting seen, but don't keep your whole business there.</p>
+              </div>
+            </details>
+
+          </div>
+        </div>
+
+        <!-- ================================================================
+             GROUP 3: Working with eRevCom
+             ================================================================ -->
+        <div class="faq-group" id="working-with-erevcom">
+          <h2 class="faq-group-heading">Working with eRevCom</h2>
+          
+          <div class="faq-items-list">
+            
+            <!-- Question 7 -->
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span class="faq-question">Will I own my brand, website and customer list?</span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </span>
+              </summary>
+              <div class="faq-content">
+                <p>Yes. You stay the owner of all three.</p>
+              </div>
+            </details>
+
+            <!-- Question 8 -->
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span class="faq-question">Can customers pay cash on delivery and return products?</span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </span>
+              </summary>
+              <div class="faq-content">
+                <p>Yes. Your online shop supports cash on delivery, easy returns and quick support.</p>
+              </div>
+            </details>
+
+            <!-- Question 9 -->
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span class="faq-question">Do I need to know computers or social media?</span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </span>
+              </summary>
+              <div class="faq-content">
+                <p>No. We handle the website, the marketing and the customer care. You keep making.</p>
+              </div>
+            </details>
+
+            <!-- Question 10 -->
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span class="faq-question">Why work with eRevCom?</span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </span>
+              </summary>
+              <div class="faq-content">
+                <p>We've built and run online brands ourselves. We are one team for brand, website, marketing and customer care. And we talk in simple numbers: orders, profit and repeat customers.</p>
+              </div>
+            </details>
+
+            <!-- Question 11 -->
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span class="faq-question">Which trades do you help?</span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </span>
+              </summary>
+              <div class="faq-content">
+                <p>Almost anything made or sold in India: clothing, home and kitchen, pottery, handicrafts, food, leather, toys, chemicals and more. Don't see yours? Message us and we'll tell you honestly if we can help.</p>
+              </div>
+            </details>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 3: Closing Invitation Band (Black Band)
+         ==================================================================== -->
+    <section class="section-invitation-band screen-section" id="contact">
+      <div class="container">
+
+        <div class="invitation-band-content">
+          <div class="invitation-text-wrap">
+            <h2 class="invitation-headline">Your next customer should know your name.</h2>
+            <span class="hero-hindi invitation-hindi">अगला ग्राहक आपके नाम से आए।</span>
+            <p class="invitation-desc">
+              A free 20-minute call. Tell us what you make, and we'll show you how to sell it directly.
+            </p>
+          </div>
+
+          <div class="invitation-action">
+            <a href="https://wa.me/919773694795?text=Hi%20eRevCom"
+               class="btn btn-primary"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="WhatsApp us">
+              <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4-.1-.5s-.7-1.7-.9-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.4 5L2 22l5.2-1.4c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.9-1.4-1.4-3-1.4-4.7 0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.7-8.5 8.7z"/>
+              </svg>
+              <span>WhatsApp us</span>
+              <span>&nearr;</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================================================================
+       Site Footer (Shared across all pages)
+       ====================================================================== -->
+  <footer class="site-footer" id="site-footer">
+    <div class="container footer-container">
+
+      <div class="footer-top-grid">
+        <!-- 1. Brand Column -->
+        <div class="footer-col-brand">
+          <a href="index.html" class="footer-logo-link" aria-label="eRevCom Homepage">
+            <!-- DRAFT: Request design team for a proper wordmark-only SVG logo -->
+            <img src="assets/logo-yellow.png?v=2" alt="eRevCom" class="footer-logo-img">
+          </a>
+          <p class="footer-brand-motto">
+            नाम आपका, ग्राहक आपके।
+          </p>
+          <p class="footer-brand-sub">
+            Make it. Name it. Own it.
+          </p>
+        </div>
+
+        <!-- 2. Navigation Column -->
+        <div class="footer-col-nav">
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-links-list">
+            <li><a href="our-services.html">Our Services</a></li>
+            <li><a href="our-work.html">Our Work</a></li>
+            <li><a href="how-we-work.html">How We Work</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="faq.html" class="is-active" aria-current="page">FAQ</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- 3. Direct Action Column -->
+        <div class="footer-col-cta">
+          <h4 class="footer-heading">Direct Contact</h4>
+          <p class="footer-cta-desc">
+            Talk directly to our founding team on WhatsApp about your craft and products.
+          </p>
+          <a href="https://wa.me/919773694795?text=Hi%20eRevCom"
+             class="btn-footer-whatsapp"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="WhatsApp us">
+            <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4-.1-.5s-.7-1.7-.9-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.4 5L2 22l5.2-1.4c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.9-1.4-1.4-3-1.4-4.7 0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.7-8.5 8.7z"/>
+            </svg>
+            <span>WhatsApp us</span>
+            <span>&nearr;</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom-bar">
+        <div class="footer-legal-group">
+          <!-- DRAFT: company name not in brief, confirm legal name with Imran -->
+          <p class="footer-copy-text">&copy; 2026 eRevCom Technologies. Built for India's makers, manufacturers and craftspeople.</p>
+          <nav class="footer-legal-links" aria-label="Legal">
+            <a href="privacy-policy.html" class="footer-legal-link">Privacy Policy</a>
+            <a href="terms.html" class="footer-legal-link">Terms &amp; Conditions</a>
+          </nav>
+        </div>
+        <!-- DRAFT: positioning copy not in brief, confirm with Imran -->
+        <p class="footer-note-text">No middlemen. You own your brand, your store, and your customer relationships.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  
+  <script>
+    // Expand All / Collapse All functionality
+    document.addEventListener('DOMContentLoaded', function() {
+      const toggleBtn = document.getElementById('faq-toggle-all');
+      const faqItems = document.querySelectorAll('.faq-item');
+      
+      if (toggleBtn && faqItems.length > 0) {
+        let allExpanded = false;
+        
+        toggleBtn.addEventListener('click', function() {
+          allExpanded = !allExpanded;
+          
+          faqItems.forEach(item => {
+            if (allExpanded) {
+              item.setAttribute('open', '');
+            } else {
+              item.removeAttribute('open');
+            }
+          });
+          
+          const icon = toggleBtn.querySelector('.toggle-icon');
+          const text = toggleBtn.querySelector('.toggle-text');
+          
+          if (allExpanded) {
+            icon.textContent = '−';
+            text.textContent = 'Collapse all';
+            toggleBtn.setAttribute('aria-expanded', 'true');
+          } else {
+            icon.textContent = '+';
+            text.textContent = 'Expand all';
+            toggleBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+# Temporary verification scripts and screenshots (102 MB)
+erevcom website v1/scratch/
+scratch/
+
+# Python / OS / editor caches
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,453 @@
+/* ==========================================================================
+   Base Styles, CSS Reset & Shared Typography System
+   ========================================================================== */
+
+/* Google Fonts: Poppins (Bold for headings) & Mukta (Body & Devanagari) */
+@import url('https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap');
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+  overflow-x: clip;
+  width: 100%;
+  color: var(--color-text-main);
+  background-color: var(--color-cream);
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--font-body-size);
+  line-height: var(--line-height-body);
+  color: var(--color-text-main);
+  background-color: var(--color-cream);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+  width: 100%;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --------------------------------------------------------------------------
+   Headings Hierarchy
+   -------------------------------------------------------------------------- */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--color-brand-black);
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  font-size: var(--font-hero-headline);
+  line-height: var(--line-height-hero);
+}
+
+h2 {
+  font-size: var(--font-section-heading);
+  line-height: var(--line-height-section);
+}
+
+h3 {
+  font-size: var(--font-card-heading);
+  line-height: var(--line-height-card);
+}
+
+h4 {
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+
+p {
+  color: var(--color-text-main);
+  font-size: var(--font-body-size);
+  line-height: var(--line-height-body);
+  max-width: var(--max-line-length);
+  margin-bottom: var(--space-16);
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Small Labels (Eyebrow Text): 0.85rem, uppercase, letter-spacing 0.08em
+   Default on light backgrounds: var(--text-2)
+   -------------------------------------------------------------------------- */
+.hero-eyebrow,
+.eyebrow,
+.industry-eyebrow,
+.section-subhead-label,
+.story-industry-eyebrow,
+.chain-label-eyebrow,
+.eyebrow-dark {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-8);
+  font-family: var(--font-heading);
+  font-size: var(--font-eyebrow-size);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-eyebrow);
+  color: var(--text-2);
+  line-height: 1.25;
+  margin-bottom: var(--space-8);
+}
+
+.hero-eyebrow-dot,
+.industry-eyebrow-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--color-brand-yellow);
+  box-shadow: 0 0 0 2px var(--line);
+  flex-shrink: 0;
+}
+
+/* Eyebrows on dark backgrounds: Hero, black sections, dark cards, footer, mobile drawer */
+#hero .hero-eyebrow,
+.hero-dark .hero-eyebrow,
+.bg-dark .hero-eyebrow,
+.bg-dark .eyebrow,
+.dark-section .hero-eyebrow,
+.dark-section .eyebrow,
+.site-footer .hero-eyebrow,
+.site-footer .eyebrow,
+.own-results-card .hero-eyebrow,
+.own-results-card .eyebrow,
+.black-bar .hero-eyebrow,
+.black-bar .eyebrow,
+.mobile-nav-drawer .hero-eyebrow,
+.mobile-nav-drawer .eyebrow,
+.eyebrow-light {
+  color: var(--color-brand-yellow);
+}
+
+#hero .hero-eyebrow-dot,
+.hero-dark .hero-eyebrow-dot,
+.bg-dark .hero-eyebrow-dot,
+.dark-section .hero-eyebrow-dot,
+.own-results-card .hero-eyebrow-dot,
+.eyebrow-light .hero-eyebrow-dot {
+  box-shadow: none;
+}
+
+/* --------------------------------------------------------------------------
+   Hindi Lines: Mukta, weight 600, NOT italic, 1.25rem, warm clay colour
+   -------------------------------------------------------------------------- */
+.hindi-line,
+.hero-hindi,
+.section-hindi,
+.contact-hindi,
+.map-hindi,
+.stat-hindi,
+.card-hindi,
+.map-closing-hindi,
+.footer-hindi-tagline {
+  font-family: var(--font-body);
+  font-weight: var(--font-hindi-weight);
+  font-style: normal;
+  font-size: var(--font-hindi-size);
+  color: var(--color-hindi);
+  line-height: 1.35;
+  display: block;
+  margin-top: var(--space-8);
+  margin-bottom: var(--space-16);
+}
+
+/* --------------------------------------------------------------------------
+   Images & Media
+   -------------------------------------------------------------------------- */
+img,
+picture,
+video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Global SVG rule: every inline SVG icon must have an explicit size */
+svg {
+  width: 1.25em;
+  height: 1.25em;
+  flex-shrink: 0;
+}
+
+/* WhatsApp icon in buttons: strictly 20px to 24px (22px default) */
+.icon-wa,
+.btn .icon-wa,
+.btn-primary .icon-wa,
+.btn-secondary .icon-wa,
+.btn-whatsapp-nav .icon-wa,
+.btn-sticky-mobile-whatsapp .icon-wa,
+.btn-whatsapp-mobile-drawer .icon-wa,
+.btn-footer-whatsapp .icon-wa,
+.footer-btn-wa .icon-wa,
+.contact-wa-direct-btn .icon-wa,
+.btn-final-wa .icon-wa {
+  width: 22px;
+  height: 22px;
+  min-width: 22px;
+  min-height: 22px;
+  max-width: 24px;
+  max-height: 24px;
+  flex-shrink: 0;
+  display: inline-block;
+  vertical-align: middle;
+  fill: currentColor;
+}
+
+/* --------------------------------------------------------------------------
+   Links & Base Utilities
+   -------------------------------------------------------------------------- */
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+/* --------------------------------------------------------------------------
+   Container: Max-width 1200px, 24px side padding on mobile, 48px on desktop
+   -------------------------------------------------------------------------- */
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--container-padding-mobile);
+  padding-right: var(--container-padding-mobile);
+  box-sizing: border-box;
+}
+
+@media (min-width: 769px) {
+  .container {
+    padding-left: var(--container-padding-desktop);
+    padding-right: var(--container-padding-desktop);
+  }
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+/* --------------------------------------------------------------------------
+   Unified 56px Button System
+   Height 56px, rounded 999px, consistent styling across the site
+   -------------------------------------------------------------------------- */
+.btn,
+.btn-primary,
+.btn-secondary,
+.btn-whatsapp-nav,
+.closing-banner-btn,
+.hero-btn,
+.contact-wa-direct-btn {
+  height: var(--btn-height);
+  min-height: var(--btn-height);
+  padding: 0 var(--btn-padding-desktop);
+  border-radius: var(--radius-button);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-8);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1;
+  white-space: nowrap;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  box-sizing: border-box;
+  transition: transform var(--transition-fast), background-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+/* Primary Action Buttons (Yellow) */
+.btn-primary,
+.btn-whatsapp-nav,
+.contact-wa-direct-btn {
+  background-color: var(--color-brand-yellow);
+  color: var(--color-brand-black);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-sm);
+}
+
+.btn-primary:hover,
+.btn-whatsapp-nav:hover,
+.contact-wa-direct-btn:hover {
+  background-color: var(--color-brand-yellow-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  color: var(--color-brand-black);
+}
+
+/* Secondary Action Buttons (Dark) */
+.btn-secondary,
+.closing-banner-btn {
+  background-color: var(--color-brand-black);
+  color: var(--color-cream);
+  box-shadow: var(--shadow-sm);
+}
+
+.btn-secondary:hover,
+.closing-banner-btn:hover {
+  background-color: var(--black);
+  transform: translateY(-2px);
+  color: var(--color-cream);
+}
+
+/* Visually Hidden */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Mobile-First Typography & Viewport Rules (max-width: 768px)
+   Text is at least 18px on mobile, high contrast, clean line-height
+   -------------------------------------------------------------------------- */
+@media (max-width: 768px) {
+  /* Full-width in-page action buttons on mobile per redesign spec */
+  .btn,
+  .btn-primary,
+  .btn-secondary,
+  .hero-btn-secondary,
+  .closing-banner-btn,
+  .hero-btn,
+  .contact-wa-direct-btn,
+  .contact-wa-btn,
+  .hero-btn-group .btn,
+  .cta-actions .btn {
+    width: 100% !important;
+  }
+
+  html {
+    font-size: 18px;
+  }
+
+  body {
+    font-size: 18px;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  body,
+  p,
+  span,
+  a,
+  li,
+  input,
+  textarea,
+  button,
+  label,
+  figcaption,
+  blockquote,
+  .hero-caption-strip,
+  .hero-desc,
+  .fact-label,
+  .story-photo-caption,
+  .badge-label,
+  .trust-point-text,
+  .footer-mission-note,
+  .footer-contact-text,
+  .footer-link,
+  .map-tap-instruction,
+  .sticky-whatsapp-mobile,
+  .btn-whatsapp-nav,
+  .footer-bottom-bar,
+  .footer-badge-motto,
+  .footer-col-title,
+  .contact-wa-direct-label,
+  .contact-wa-direct-btn,
+  .industry-header-caption,
+  .stuck-desc,
+  .pillar-desc,
+  .own-point-text,
+  .client-author-meta,
+  .industry-status-tag,
+  .comparison-card-label,
+  .comparison-point,
+  .stat-explanation,
+  .stat-closing-text,
+  .town-state-display,
+  .town-craft-tag,
+  .client-status-badge,
+  .btn-primary,
+  .btn-secondary {
+    font-size: max(18px, 1rem);
+  }
+
+  .btn,
+  .btn-primary,
+  .btn-secondary,
+  .btn-whatsapp-nav,
+  .closing-banner-btn,
+  .hero-btn,
+  .contact-wa-direct-btn {
+    padding: 0 var(--btn-padding-mobile);
+    font-size: 18px !important;
+  }
+
+  .stat-metric {
+    font-size: clamp(2.4rem, 8vw, 3.25rem);
+  }
+
+  .hindi-line,
+  .hero-hindi,
+  .contact-hindi,
+  .map-hindi,
+  .footer-hindi-tagline,
+  .section-hindi {
+    font-size: max(20px, 1.25rem);
+  }
+}
+
+@media (max-width: 520px) {
+
+  html,
+  body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  .site-header {
+    width: 100%;
+    max-width: 100%;
+  }
+}

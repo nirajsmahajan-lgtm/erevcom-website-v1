@@ -1,0 +1,272 @@
+/* ==========================================================================
+   eRevCom Master Shared Stylesheet
+   One colour palette defined per redesign specification
+   ========================================================================== */
+
+:root {
+  --black: #0F0E0C;
+  --yellow: #FFD400;
+  --bg: #FAF7F0;
+  --band: #F1ECE1;
+  --card: #FFFFFF;
+  --line: #D9D2C3;
+  --text: #141311;
+  --text-2: #4D4940;
+  --on-dark: #FFFFFF;
+  --on-dark-2: #E6E1D6;
+}
+
+/* ==========================================================================
+   Shared Lead Form Component (.lead-form)
+   Single source of truth across Homepage, Contact, How We Work, About & FAQ
+   ========================================================================== */
+.lead-form {
+  background-color: var(--card);
+  border-radius: 16px;
+  border-top: 4px solid var(--yellow);
+  padding: 40px;
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.lead-form .lead-form__title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.4rem, 2vw, 1.75rem);
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--black);
+  margin: 0 0 24px 0;
+}
+
+.lead-form .lead-form__form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  margin: 0;
+}
+
+.lead-form .lead-form__form input[type="hidden"] {
+  display: none;
+}
+
+.lead-form .lead-form__group {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+  margin: 0;
+  position: relative;
+}
+
+.lead-form .lead-form__label {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.3;
+  color: var(--black);
+  margin: 0;
+}
+
+.lead-form .lead-form__required {
+  color: var(--text-2);
+  margin-left: 2px;
+}
+
+.lead-form .lead-form__optional {
+  font-weight: 400;
+  color: var(--text-2);
+}
+
+.lead-form .lead-form__input,
+.lead-form .lead-form__select {
+  width: 100%;
+  height: 56px;
+  min-height: 56px;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  padding: 0 20px;
+  font-size: 18px;
+  font-family: var(--font-body);
+  line-height: normal;
+  color: var(--black);
+  background-color: var(--bg);
+  box-sizing: border-box;
+  transition: border-color 0.18s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.18s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.lead-form .lead-form__input::placeholder {
+  color: var(--text-2);
+  opacity: 1;
+}
+
+.lead-form .lead-form__select {
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%230F0E0C%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E");
+  background-repeat: no-repeat;
+  background-position: right 20px top 50%;
+  background-size: 12px auto;
+  cursor: pointer;
+}
+
+.lead-form .lead-form__input:focus,
+.lead-form .lead-form__select:focus {
+  outline: none;
+  border-color: var(--yellow);
+  background-color: var(--card);
+}
+
+.lead-form .lead-form__input.has-error {
+  border-color: var(--text-2);
+  background-color: var(--band);
+}
+
+.lead-form .lead-form__error {
+  display: none;
+  color: var(--text-2);
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: -6px 0 0 0;
+}
+
+.lead-form .lead-form__error.is-visible {
+  display: block;
+}
+
+.lead-form .lead-form__submit {
+  width: 100%;
+  height: 56px;
+  min-height: 56px;
+  padding: 0 24px;
+  margin: 12px 0 0 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  white-space: nowrap;
+  background-color: var(--yellow);
+  color: var(--black);
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  box-sizing: border-box;
+  transition: background-color 0.18s cubic-bezier(0.4, 0, 0.2, 1), transform 0.18s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.lead-form .lead-form__submit:hover {
+  background-color: var(--yellow);
+  color: var(--black);
+  transform: translateY(-2px);
+}
+
+.lead-form .lead-form__submit:disabled {
+  opacity: 0.75;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.lead-form .lead-form__consent {
+  margin: 4px 0 0 0;
+  padding: 0;
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--text-2);
+  text-align: center;
+  max-width: none;
+}
+
+.lead-form .lead-form__consent a {
+  color: var(--text);
+  font-size: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.lead-form .lead-form__consent a:hover,
+.lead-form .lead-form__consent a:focus-visible {
+  color: var(--black);
+}
+
+.lead-form .lead-form__privacy {
+  margin: -12px 0 0 0;
+  padding: 0;
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--text-2);
+  text-align: center;
+  max-width: none;
+}
+
+.lead-form .lead-form__thanks {
+  display: none;
+  padding: 48px 24px;
+  text-align: center;
+}
+
+.lead-form .lead-form__thanks.is-active {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 380px;
+}
+
+.lead-form .lead-form__thanks-badge {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: var(--yellow);
+  color: var(--black);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.lead-form .lead-form__thanks-title {
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--black);
+  margin: 0 0 12px 0;
+}
+
+.lead-form .lead-form__thanks-desc {
+  font-family: var(--font-body);
+  font-size: 18px;
+  color: var(--text);
+  line-height: 1.5;
+  max-width: none;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .lead-form {
+    padding: 32px 20px;
+  }
+
+  .lead-form .lead-form__consent,
+  .lead-form .lead-form__consent a,
+  .lead-form .lead-form__privacy {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 389px) {
+  .lead-form .lead-form__submit {
+    letter-spacing: -0.02em;
+    padding: 0 16px;
+  }
+}

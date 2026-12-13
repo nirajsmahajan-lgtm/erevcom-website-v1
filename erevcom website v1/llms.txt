@@ -1,0 +1,18 @@
+# eRevCom
+
+> Helping Indian makers, manufacturers and small businesses sell directly to customers with their own brand, online store and customer relationships.
+
+## Pages
+
+- [Home](https://erev.ai/): Overview of how eRevCom helps Indian makers build their own direct-to-customer brand.
+- [Our Services](https://erev.ai/our-services.html): Twelve services across three stages covering brand, online shop, marketing and customer care.
+- [Our Work](https://erev.ai/our-work.html): Industry stories across Indian clothing, pottery, chemicals and leather makers.
+- [How We Work](https://erev.ai/how-we-work.html): The three-step process from building your brand and store to bringing repeat buyers.
+- [About](https://erev.ai/about.html): Why eRevCom focuses on India's makers and manufacturers.
+- [FAQ](https://erev.ai/faq.html): Answers to common questions about direct-to-customer selling and working with eRevCom.
+- [Contact Us](https://erev.ai/contact.html): WhatsApp, free 20-minute call booking, and enquiry form.
+
+## Legal
+
+- [Privacy Policy](https://erev.ai/privacy-policy.html): How eRevCom collects, uses, shares and protects personal data under India's DPDP Act, 2023.
+- [Terms & Conditions](https://erev.ai/terms.html): Terms of Service governing how eRevCom works with the D2C brands and businesses it serves.

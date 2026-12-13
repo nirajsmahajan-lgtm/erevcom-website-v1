@@ -1,0 +1,248 @@
+[
+  {
+    "slug": "pottery-home",
+    "tag": "Pottery & Home",
+    "headline": "Bringing Khurja's pottery straight into Indian homes, under a Khurja name.",
+    "teaser": "Glazed pottery sold in bulk for generations with no town name. Now reaching homes directly with its own brand and ecommerce website.",
+    "product": "pottery or home goods",
+    "is_draft": false,
+    "card_image": "assets/images/card-pottery-home.webp",
+    "hero_image": "assets/images/hero-pottery.jpg",
+    "today_image": "assets/images/today-pottery.jpg",
+    "today": {
+      "sentences": [
+        "Khurja has made glazed pottery for generations.",
+        "Most of it is sold in bulk to traders and wholesalers.",
+        "It reaches homes across India without the town's name or the maker's story."
+      ]
+    },
+    "stuck": [
+      {
+        "title": "No brand",
+        "desc": "Sold without a label, so buyers never knew where the pottery came from."
+      },
+      {
+        "title": "No story told",
+        "desc": "Generations of craft, but zero direct connection with the families using the pieces."
+      },
+      {
+        "title": "No direct buyers",
+        "desc": "Dependent entirely on bulk traders who control the pricing and orders."
+      }
+    ],
+    "built": [
+      {
+        "title": "Brand",
+        "desc": "A brand rooted in Khurja and its makers, telling the craft's authentic story."
+      },
+      {
+        "title": "Own website",
+        "desc": "An ecommerce website for drinkware, serveware and dinnerware with cash on delivery and support."
+      },
+      {
+        "title": "Customers coming in",
+        "desc": "Online marketplace listings, social media, and search to bring buyers directly to the shop."
+      },
+      {
+        "title": "Customers coming back",
+        "desc": "Direct customer care, safe packaging, and personal service that keeps buyers returning."
+      }
+    ],
+    "own": {
+      "is_pending": false,
+      "items": [
+        "A direct customer base across India who order Khurja pottery by name.",
+        "Repeat buyers who wait for new collections and dinnerware sets.",
+        "Full ownership of their pricing, customer list, and town identity."
+      ]
+    },
+    "quote": {
+      "status": "Quote & video coming soon",
+      "note": "A recorded interview with the workshop founder in Khurja will be published here."
+    },
+    "cta": {
+      "headline": "Make pottery or tableware? Let's talk about your brand."
+    }
+  },
+  {
+    "slug": "ethnic-wear",
+    "tag": "Traditional & Ethnic Wear",
+    "headline": "From wholesale stock to a brand customers know by name.",
+    "teaser": "Makers selling to wholesalers while shops set the price. Now selling direct wedding and festival collections under their own brand.",
+    "product": "clothing or ethnic wear",
+    "is_draft": false,
+    "card_image": "assets/images/card-clothing-ethnic.webp",
+    "hero_image": "assets/images/hero-clothing.jpg",
+    "today_image": "assets/images/today-clothing.jpg",
+    "today": {
+      "sentences": [
+        "Most clothing makers sell to wholesalers or under other labels.",
+        "The shop sets the price, and the customer never learns who made the kurta.",
+        "The manufacturer does the hard craft while others keep the margins."
+      ]
+    },
+    "stuck": [
+      {
+        "title": "Thin margins",
+        "desc": "Selling at razor-thin wholesale rates while retail shops mark up the prices."
+      },
+      {
+        "title": "No direct customers",
+        "desc": "No customer list, no phone numbers, and no way to reach buyers directly."
+      },
+      {
+        "title": "Seasons for others",
+        "desc": "Big wedding and festival seasons earning profit for middlemen instead of the maker."
+      }
+    ],
+    "built": [
+      {
+        "title": "Brand",
+        "desc": "A brand with curated collections for weddings, haldi, mehendi, and festival seasons."
+      },
+      {
+        "title": "Own website",
+        "desc": "An ecommerce website with cash on delivery, easy returns, and quick support."
+      },
+      {
+        "title": "Customers coming in",
+        "desc": "Social media and seasonal campaigns timed for wedding and festive buying."
+      },
+      {
+        "title": "Customers coming back",
+        "desc": "Customer reviews and repeat-customer offers that bring buyers back for each occasion."
+      }
+    ],
+    "own": {
+      "is_pending": false,
+      "items": [
+        "Their own brand name on every kurta and festive outfit.",
+        "Direct orders every wedding season from customers across the country.",
+        "Customers who come back to their website instead of asking wholesalers."
+      ]
+    },
+    "quote": {
+      "status": "Quote & video coming soon",
+      "note": "A conversation with the workshop owner on shifting from wholesale to retail will be added here."
+    },
+    "cta": {
+      "headline": "Make clothing or ethnic wear? Let's talk about your brand."
+    }
+  },
+  {
+    "slug": "streetwear-fashion",
+    "tag": "Streetwear & Fashion",
+    "headline": "From a small start to five shops, and now a brand of their own.",
+    "teaser": "Started small and grew to five shops in Delhi. Now launching their own brand.",
+    "product": "clothes",
+    "is_draft": false,
+    "card_image": "assets/images/streetwear-cover.jpg",
+    "card_image_alt": "Streetwear clothes on a rack",
+    "hero_image": "assets/images/streetwear-cover.jpg",
+    "hero_image_alt": "Streetwear clothes on a rack",
+    "is_custom_narrative": true,
+    "narrative": {
+      "started": {
+        "title": "How it started",
+        "step_label": "Started",
+        "text": "The owner started from the streets. With a warehouse of stock, he began selling clothes in Delhi."
+      },
+      "grew": {
+        "title": "How it grew",
+        "step_label": "Grew",
+        "text": "Customers kept coming, and the business kept growing. Today there are five shops across Delhi."
+      },
+      "stuck": {
+        "title": "Where they got stuck",
+        "step_label": "Got stuck",
+        "intro": "The business was doing well. But the owner could not see the full picture.",
+        "points": [
+          "He did not know how much money was really coming in.",
+          "He did not know where costs could be cut.",
+          "Good sales were hiding the real numbers."
+        ]
+      },
+      "what_we_did": {
+        "title": "What we did",
+        "step_label": "Launched a brand",
+        "text": "We sat down with the owner and went through the business, one step at a time. We helped him see where the money comes in and where it goes out, and where costs can come down. Once the numbers were clear, we launched the business as a brand of its own."
+      }
+    },
+    "own": {
+      "is_pending": true,
+      "text": "A brand with their own name, built on a business that already worked. Results will be shared soon."
+    },
+    "quote": {
+      "status": "Client conversation",
+      "note": "To be added"
+    },
+    "cta": {
+      "headline": "Make clothes? Let's talk about your brand."
+    }
+  },
+  {
+    "slug": "chemicals-lab-supplies",
+    "tag": "Chemicals & Lab Supplies",
+    "headline": "From selling only through dealers to schools, labs and hobbyists buying directly.",
+    "teaser": "Selling almost everything through dealers with no direct enquiries. Now reaching schools, labs and hobbyists directly through their own website.",
+    "product": "chemicals or lab supplies",
+    "is_draft": false,
+    "card_image": "assets/images/card-chemicals-lab.webp",
+    "hero_image": "assets/images/hero-chemicals.jpg",
+    "today_image": "assets/images/today-chemicals.jpg",
+    "today": {
+      "sentences": [
+        "Chemical suppliers sell almost everything through dealers and distributors.",
+        "Small buyers like schools, labs and hobbyists can't find them directly.",
+        "Dealers control access to buyers and take large distribution cuts."
+      ]
+    },
+    "stuck": [
+      {
+        "title": "Dealer dependence",
+        "desc": "Tied to regional distributor networks and slow payment cycles."
+      },
+      {
+        "title": "No direct enquiries",
+        "desc": "Labs and schools had no simple way to enquire or order directly."
+      },
+      {
+        "title": "Untapped buyers",
+        "desc": "No way to reach new buyer groups like hobbyists, research labs, and smaller institutes."
+      }
+    ],
+    "built": [
+      {
+        "title": "Brand",
+        "desc": "A trusted brand and ecommerce website with clear specifications for direct buyers."
+      },
+      {
+        "title": "Own website",
+        "desc": "A straightforward ecommerce website with technical details, simple ordering, and support."
+      },
+      {
+        "title": "Customers coming in",
+        "desc": "Ads and search campaigns targeted specifically for each buyer group."
+      },
+      {
+        "title": "Customers coming back",
+        "desc": "A 30-day follow-up message series that keeps labs and schools ordering regularly."
+      }
+    ],
+    "own": {
+      "is_pending": false,
+      "items": [
+        "Direct relationships with schools, labs and hobbyists across the country.",
+        "Regular repeat orders without relying on local distributors.",
+        "A predictable re-order schedule with repeat buyers every month."
+      ]
+    },
+    "quote": {
+      "status": "Quote & video coming soon",
+      "note": "A conversation with the technical founder on direct institution sales will be published here."
+    },
+    "cta": {
+      "headline": "Make chemicals or lab supplies? Let's talk about your brand."
+    }
+  }
+]
